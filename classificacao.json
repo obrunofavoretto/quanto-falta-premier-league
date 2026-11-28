@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-11-28T10:05:58.858780+00:00",
+  "fetchedAt": "2026-11-28T18:46:46.077466+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -48,34 +48,34 @@
       "sourceId": "364"
     },
     {
+      "id": 427353087,
+      "name": "Brentford",
+      "points": 20,
+      "played": 12,
+      "goalsFor": 24,
+      "goalsAgainst": 11,
+      "position": 5,
+      "sourceId": "337"
+    },
+    {
+      "id": 2318099650,
+      "name": "Leeds United",
+      "points": 20,
+      "played": 12,
+      "goalsFor": 17,
+      "goalsAgainst": 9,
+      "position": 6,
+      "sourceId": "357"
+    },
+    {
       "id": 1927203410,
       "name": "Bournemouth",
       "points": 18,
       "played": 11,
       "goalsFor": 18,
       "goalsAgainst": 14,
-      "position": 5,
-      "sourceId": "349"
-    },
-    {
-      "id": 427353087,
-      "name": "Brentford",
-      "points": 17,
-      "played": 11,
-      "goalsFor": 20,
-      "goalsAgainst": 11,
-      "position": 6,
-      "sourceId": "337"
-    },
-    {
-      "id": 2318099650,
-      "name": "Leeds United",
-      "points": 17,
-      "played": 11,
-      "goalsFor": 14,
-      "goalsAgainst": 9,
       "position": 7,
-      "sourceId": "357"
+      "sourceId": "349"
     },
     {
       "id": 1379034432,
@@ -151,9 +151,9 @@
       "id": 1794067481,
       "name": "Coventry City",
       "points": 12,
-      "played": 11,
+      "played": 12,
       "goalsFor": 13,
-      "goalsAgainst": 21,
+      "goalsAgainst": 24,
       "position": 15,
       "sourceId": "388"
     },
@@ -191,9 +191,9 @@
       "id": 1720017301,
       "name": "Manchester United",
       "points": 8,
-      "played": 11,
+      "played": 12,
       "goalsFor": 14,
-      "goalsAgainst": 23,
+      "goalsAgainst": 27,
       "position": 19,
       "sourceId": "360"
     },
