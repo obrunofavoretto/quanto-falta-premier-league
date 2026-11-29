@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-11-28T18:46:46.077466+00:00",
+  "fetchedAt": "2026-11-29T00:23:19.430934+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -77,15 +77,15 @@
       "completed": 11
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
-      "sourceId": "306",
-      "completed": 11
-    },
-    {
       "id": 4139029080,
       "name": "Aston Villa",
       "sourceId": "362",
+      "completed": 12
+    },
+    {
+      "id": 1624054493,
+      "name": "Hull City",
+      "sourceId": "306",
       "completed": 11
     },
     {
@@ -101,6 +101,12 @@
       "completed": 12
     },
     {
+      "id": 3396454865,
+      "name": "Ipswich Town",
+      "sourceId": "373",
+      "completed": 12
+    },
+    {
       "id": 1794067481,
       "name": "Coventry City",
       "sourceId": "388",
@@ -110,12 +116,6 @@
       "id": 1418042351,
       "name": "Fulham",
       "sourceId": "370",
-      "completed": 11
-    },
-    {
-      "id": 3396454865,
-      "name": "Ipswich Town",
-      "sourceId": "373",
       "completed": 11
     },
     {
@@ -3061,8 +3061,40 @@
       ],
       "firstScorer": 2318099650,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878752",
+      "date": "2026-11-28T17:30Z",
+      "home": 3396454865,
+      "away": 4139029080,
+      "hg": 2,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 4139029080,
+          "minute": "16",
+          "bin": 1
+        },
+        {
+          "team": 3396454865,
+          "minute": "18",
+          "bin": 1
+        },
+        {
+          "team": 4139029080,
+          "minute": "26",
+          "bin": 1
+        },
+        {
+          "team": 3396454865,
+          "minute": "56",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 4139029080,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 113,
+  "completedMatches": 114,
   "excluded": []
 }

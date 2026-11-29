@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-11-28T18:46:46.077466+00:00",
+  "fetchedAt": "2026-11-29T00:23:19.430934+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -108,24 +108,24 @@
       "sourceId": "367"
     },
     {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "points": 15,
+      "played": 12,
+      "goalsFor": 16,
+      "goalsAgainst": 19,
+      "position": 11,
+      "sourceId": "362"
+    },
+    {
       "id": 1624054493,
       "name": "Hull City",
       "points": 14,
       "played": 11,
       "goalsFor": 13,
       "goalsAgainst": 11,
-      "position": 11,
-      "sourceId": "306"
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "points": 14,
-      "played": 11,
-      "goalsFor": 14,
-      "goalsAgainst": 17,
       "position": 12,
-      "sourceId": "362"
+      "sourceId": "306"
     },
     {
       "id": 1297411068,
@@ -148,13 +148,23 @@
       "sourceId": "393"
     },
     {
+      "id": 3396454865,
+      "name": "Ipswich Town",
+      "points": 12,
+      "played": 12,
+      "goalsFor": 17,
+      "goalsAgainst": 24,
+      "position": 15,
+      "sourceId": "373"
+    },
+    {
       "id": 1794067481,
       "name": "Coventry City",
       "points": 12,
       "played": 12,
       "goalsFor": 13,
       "goalsAgainst": 24,
-      "position": 15,
+      "position": 16,
       "sourceId": "388"
     },
     {
@@ -164,18 +174,8 @@
       "played": 11,
       "goalsFor": 11,
       "goalsAgainst": 13,
-      "position": 16,
-      "sourceId": "370"
-    },
-    {
-      "id": 3396454865,
-      "name": "Ipswich Town",
-      "points": 11,
-      "played": 11,
-      "goalsFor": 15,
-      "goalsAgainst": 22,
       "position": 17,
-      "sourceId": "373"
+      "sourceId": "370"
     },
     {
       "id": 3563134987,
