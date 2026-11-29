@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:36:48.973992+00:00",
+  "fetchedAt": "2026-11-29T23:54:54.600128+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,12 +10,22 @@
     {
       "id": 3677107027,
       "name": "Arsenal",
-      "points": 28,
-      "played": 11,
-      "goalsFor": 17,
-      "goalsAgainst": 7,
+      "points": 29,
+      "played": 12,
+      "goalsFor": 19,
+      "goalsAgainst": 9,
       "position": 1,
       "sourceId": "359"
+    },
+    {
+      "id": 1247788217,
+      "name": "Manchester City",
+      "points": 23,
+      "played": 12,
+      "goalsFor": 24,
+      "goalsAgainst": 16,
+      "position": 2,
+      "sourceId": "382"
     },
     {
       "id": 2330524003,
@@ -24,18 +34,8 @@
       "played": 12,
       "goalsFor": 26,
       "goalsAgainst": 10,
-      "position": 2,
-      "sourceId": "331"
-    },
-    {
-      "id": 1247788217,
-      "name": "Manchester City",
-      "points": 22,
-      "played": 11,
-      "goalsFor": 22,
-      "goalsAgainst": 14,
       "position": 3,
-      "sourceId": "382"
+      "sourceId": "331"
     },
     {
       "id": 3776193425,

@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-11-29T17:36:48.973992+00:00",
+  "fetchedAt": "2026-11-29T23:54:54.600128+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -9,13 +9,13 @@
       "id": 3677107027,
       "name": "Arsenal",
       "home": {
-        "played": 5,
-        "points": 15,
+        "played": 6,
+        "points": 16,
         "wins": 5,
-        "draws": 0,
+        "draws": 1,
         "losses": 0,
-        "goalsFor": 10,
-        "goalsAgainst": 2
+        "goalsFor": 12,
+        "goalsAgainst": 4
       },
       "away": {
         "played": 6,
@@ -25,6 +25,28 @@
         "losses": 1,
         "goalsFor": 7,
         "goalsAgainst": 5
+      }
+    },
+    {
+      "id": 1247788217,
+      "name": "Manchester City",
+      "home": {
+        "played": 6,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 12,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 12,
+        "goalsAgainst": 8
       }
     },
     {
@@ -47,28 +69,6 @@
         "losses": 3,
         "goalsFor": 11,
         "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 1247788217,
-      "name": "Manchester City",
-      "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 12,
-        "goalsAgainst": 8
-      },
-      "away": {
-        "played": 5,
-        "points": 9,
-        "wins": 3,
-        "draws": 0,
-        "losses": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 6
       }
     },
     {
