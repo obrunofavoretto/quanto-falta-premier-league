@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-01T10:36:10.977181+00:00",
+  "fetchedAt": "2026-12-02T08:41:36.215573+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -138,34 +138,34 @@
       "sourceId": "362"
     },
     {
+      "id": 1794067481,
+      "name": "Coventry City",
+      "points": 15,
+      "played": 13,
+      "goalsFor": 15,
+      "goalsAgainst": 24,
+      "position": 14,
+      "sourceId": "388"
+    },
+    {
       "id": 3231051264,
       "name": "Nottingham Forest",
       "points": 12,
       "played": 12,
       "goalsFor": 12,
       "goalsAgainst": 17,
-      "position": 14,
+      "position": 15,
       "sourceId": "393"
     },
     {
       "id": 3396454865,
       "name": "Ipswich Town",
       "points": 12,
-      "played": 12,
+      "played": 13,
       "goalsFor": 17,
-      "goalsAgainst": 24,
-      "position": 15,
-      "sourceId": "373"
-    },
-    {
-      "id": 1794067481,
-      "name": "Coventry City",
-      "points": 12,
-      "played": 12,
-      "goalsFor": 13,
-      "goalsAgainst": 24,
+      "goalsAgainst": 26,
       "position": 16,
-      "sourceId": "388"
+      "sourceId": "373"
     },
     {
       "id": 1418042351,

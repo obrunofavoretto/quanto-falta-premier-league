@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-01T10:36:10.977181+00:00",
+  "fetchedAt": "2026-12-02T08:41:36.215573+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -95,6 +95,12 @@
       "completed": 12
     },
     {
+      "id": 1794067481,
+      "name": "Coventry City",
+      "sourceId": "388",
+      "completed": 13
+    },
+    {
       "id": 3231051264,
       "name": "Nottingham Forest",
       "sourceId": "393",
@@ -104,13 +110,7 @@
       "id": 3396454865,
       "name": "Ipswich Town",
       "sourceId": "373",
-      "completed": 12
-    },
-    {
-      "id": 1794067481,
-      "name": "Coventry City",
-      "sourceId": "388",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1418042351,
@@ -3250,8 +3250,30 @@
       ],
       "firstScorer": 1247788217,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879221",
+      "date": "2026-12-01T20:00Z",
+      "home": 1794067481,
+      "away": 3396454865,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1794067481,
+          "minute": "42",
+          "bin": 2
+        },
+        {
+          "team": 1794067481,
+          "minute": "88",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1794067481,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 120,
+  "completedMatches": 121,
   "excluded": []
 }
