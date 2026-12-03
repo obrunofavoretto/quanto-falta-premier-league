@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-02T08:41:36.215573+00:00",
+  "fetchedAt": "2026-12-03T11:13:19.925161+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,25 +18,25 @@
         "goalsAgainst": 4
       },
       "away": {
-        "played": 6,
-        "points": 13,
+        "played": 7,
+        "points": 14,
         "wins": 4,
-        "draws": 1,
+        "draws": 2,
         "losses": 1,
-        "goalsFor": 7,
-        "goalsAgainst": 5
+        "goalsFor": 8,
+        "goalsAgainst": 6
       }
     },
     {
       "id": 1247788217,
       "name": "Manchester City",
       "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
+        "played": 7,
+        "points": 16,
+        "wins": 5,
         "draws": 1,
         "losses": 1,
-        "goalsFor": 12,
+        "goalsFor": 14,
         "goalsAgainst": 8
       },
       "away": {
@@ -47,6 +47,28 @@
         "losses": 2,
         "goalsFor": 12,
         "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 3776193425,
+      "name": "Liverpool",
+      "home": {
+        "played": 7,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 2,
+        "goalsFor": 10,
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 6,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 0,
+        "goalsFor": 11,
+        "goalsAgainst": 5
       }
     },
     {
@@ -62,45 +84,23 @@
         "goalsAgainst": 2
       },
       "away": {
-        "played": 6,
-        "points": 9,
+        "played": 7,
+        "points": 10,
         "wins": 3,
-        "draws": 0,
+        "draws": 1,
         "losses": 3,
         "goalsFor": 11,
         "goalsAgainst": 8
       }
     },
     {
-      "id": 3776193425,
-      "name": "Liverpool",
-      "home": {
-        "played": 6,
-        "points": 8,
-        "wins": 2,
-        "draws": 2,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 6,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 0,
-        "goalsFor": 11,
-        "goalsAgainst": 5
-      }
-    },
-    {
       "id": 1927203410,
       "name": "Bournemouth",
       "home": {
-        "played": 6,
-        "points": 11,
+        "played": 7,
+        "points": 12,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 1,
         "goalsFor": 9,
         "goalsAgainst": 4
@@ -119,13 +119,13 @@
       "id": 427353087,
       "name": "Brentford",
       "home": {
-        "played": 6,
-        "points": 13,
+        "played": 7,
+        "points": 14,
         "wins": 4,
-        "draws": 1,
+        "draws": 2,
         "losses": 1,
-        "goalsFor": 14,
-        "goalsAgainst": 3
+        "goalsFor": 15,
+        "goalsAgainst": 4
       },
       "away": {
         "played": 6,
@@ -150,13 +150,79 @@
         "goalsAgainst": 3
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 8,
         "wins": 2,
         "draws": 2,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 7,
+        "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 1379034432,
+      "name": "Chelsea",
+      "home": {
+        "played": 7,
+        "points": 13,
+        "wins": 4,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 16,
+        "goalsAgainst": 13
+      },
+      "away": {
+        "played": 6,
+        "points": 6,
+        "wins": 2,
+        "draws": 0,
+        "losses": 4,
+        "goalsFor": 8,
+        "goalsAgainst": 11
+      }
+    },
+    {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "home": {
+        "played": 7,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 10,
+        "goalsAgainst": 10
+      },
+      "away": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 8,
+        "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 1624054493,
+      "name": "Hull City",
+      "home": {
+        "played": 7,
+        "points": 11,
+        "wins": 2,
+        "draws": 5,
+        "losses": 0,
+        "goalsFor": 10,
         "goalsAgainst": 6
+      },
+      "away": {
+        "played": 6,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 7,
+        "goalsAgainst": 8
       }
     },
     {
@@ -182,25 +248,25 @@
       }
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
+      "id": 4139029080,
+      "name": "Aston Villa",
       "home": {
-        "played": 6,
-        "points": 10,
+        "played": 7,
+        "points": 9,
         "wins": 2,
-        "draws": 4,
-        "losses": 0,
-        "goalsFor": 9,
-        "goalsAgainst": 5
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 8,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 6,
-        "points": 7,
+        "points": 9,
         "wins": 2,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 7,
-        "goalsAgainst": 8
+        "draws": 3,
+        "losses": 1,
+        "goalsFor": 10,
+        "goalsAgainst": 12
       }
     },
     {
@@ -216,79 +282,13 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 2,
-        "goalsFor": 4,
-        "goalsAgainst": 9
-      }
-    },
-    {
-      "id": 1379034432,
-      "name": "Chelsea",
-      "home": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 14,
-        "goalsAgainst": 12
-      },
-      "away": {
-        "played": 6,
-        "points": 6,
-        "wins": 2,
-        "draws": 0,
-        "losses": 4,
-        "goalsFor": 8,
+        "losses": 3,
+        "goalsFor": 5,
         "goalsAgainst": 11
-      }
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "home": {
-        "played": 6,
-        "points": 6,
-        "wins": 1,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 9
-      },
-      "away": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 9
-      }
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "home": {
-        "played": 6,
-        "points": 6,
-        "wins": 1,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 6,
-        "goalsAgainst": 7
-      },
-      "away": {
-        "played": 6,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 1,
-        "goalsFor": 10,
-        "goalsAgainst": 12
       }
     },
     {
@@ -326,13 +326,13 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 6,
-        "points": 5,
+        "played": 7,
+        "points": 6,
         "wins": 1,
-        "draws": 2,
+        "draws": 3,
         "losses": 3,
-        "goalsFor": 6,
-        "goalsAgainst": 11
+        "goalsFor": 7,
+        "goalsAgainst": 12
       }
     },
     {
@@ -392,13 +392,13 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 2,
         "wins": 0,
         "draws": 2,
-        "losses": 4,
-        "goalsFor": 6,
-        "goalsAgainst": 13
+        "losses": 5,
+        "goalsFor": 7,
+        "goalsAgainst": 15
       }
     },
     {
@@ -414,13 +414,13 @@
         "goalsAgainst": 15
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 4,
-        "goalsAgainst": 12
+        "losses": 4,
+        "goalsFor": 5,
+        "goalsAgainst": 14
       }
     },
     {
@@ -436,13 +436,13 @@
         "goalsAgainst": 16
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 4,
         "wins": 1,
         "draws": 1,
-        "losses": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 14
+        "losses": 5,
+        "goalsFor": 6,
+        "goalsAgainst": 16
       }
     }
   ]

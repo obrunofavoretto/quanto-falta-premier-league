@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-02T08:41:36.215573+00:00",
+  "fetchedAt": "2026-12-03T11:13:19.925161+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,43 +20,61 @@
       "id": 3677107027,
       "name": "Arsenal",
       "sourceId": "359",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1247788217,
       "name": "Manchester City",
       "sourceId": "382",
-      "completed": 12
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "sourceId": "331",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3776193425,
       "name": "Liverpool",
       "sourceId": "364",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "sourceId": "331",
+      "completed": 13
     },
     {
       "id": 1927203410,
       "name": "Bournemouth",
       "sourceId": "349",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 427353087,
       "name": "Brentford",
       "sourceId": "337",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 2318099650,
       "name": "Leeds United",
       "sourceId": "357",
-      "completed": 12
+      "completed": 13
+    },
+    {
+      "id": 1379034432,
+      "name": "Chelsea",
+      "sourceId": "363",
+      "completed": 13
+    },
+    {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "sourceId": "361",
+      "completed": 13
+    },
+    {
+      "id": 1624054493,
+      "name": "Hull City",
+      "sourceId": "306",
+      "completed": 13
     },
     {
       "id": 2608249282,
@@ -65,34 +83,16 @@
       "completed": 12
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
-      "sourceId": "306",
-      "completed": 12
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "sourceId": "362",
+      "completed": 13
     },
     {
       "id": 2054050316,
       "name": "Everton",
       "sourceId": "368",
-      "completed": 12
-    },
-    {
-      "id": 1379034432,
-      "name": "Chelsea",
-      "sourceId": "363",
-      "completed": 12
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "sourceId": "361",
-      "completed": 12
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "sourceId": "362",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1794067481,
@@ -104,7 +104,7 @@
       "id": 3231051264,
       "name": "Nottingham Forest",
       "sourceId": "393",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 3396454865,
@@ -122,19 +122,19 @@
       "id": 3563134987,
       "name": "Sunderland",
       "sourceId": "366",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 1720017301,
       "name": "Manchester United",
       "sourceId": "360",
-      "completed": 12
+      "completed": 13
     },
     {
       "id": 2140531550,
       "name": "Crystal Palace",
       "sourceId": "384",
-      "completed": 12
+      "completed": 13
     }
   ],
   "matches": [
@@ -3272,8 +3272,193 @@
       ],
       "firstScorer": 1794067481,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879218",
+      "date": "2026-12-02T19:30Z",
+      "home": 1247788217,
+      "away": 2318099650,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1247788217,
+          "minute": "28",
+          "bin": 1
+        },
+        {
+          "team": 1247788217,
+          "minute": "40",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 1247788217,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879219",
+      "date": "2026-12-02T19:30Z",
+      "home": 3776193425,
+      "away": 3563134987,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3776193425,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 3563134987,
+          "minute": "33",
+          "bin": 2
+        },
+        {
+          "team": 3776193425,
+          "minute": "90+5",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 3776193425,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879220",
+      "date": "2026-12-02T19:30Z",
+      "home": 1624054493,
+      "away": 3231051264,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3231051264,
+          "minute": "43",
+          "bin": 2
+        },
+        {
+          "team": 1624054493,
+          "minute": "45+10",
+          "bin": 3
+        }
+      ],
+      "firstScorer": 3231051264,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879222",
+      "date": "2026-12-02T19:30Z",
+      "home": 1379034432,
+      "away": 2140531550,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2140531550,
+          "minute": "49",
+          "bin": 4
+        },
+        {
+          "team": 1379034432,
+          "minute": "90+4",
+          "bin": 7
+        },
+        {
+          "team": 1379034432,
+          "minute": "90+6",
+          "bin": 7
+        }
+      ],
+      "firstScorer": 2140531550,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878750",
+      "date": "2026-12-02T20:15Z",
+      "home": 427353087,
+      "away": 3677107027,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3677107027,
+          "minute": "29",
+          "bin": 1
+        },
+        {
+          "team": 427353087,
+          "minute": "88",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3677107027,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878751",
+      "date": "2026-12-02T20:15Z",
+      "home": 4139029080,
+      "away": 2054050316,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 2054050316,
+          "minute": "7",
+          "bin": 0
+        },
+        {
+          "team": 4139029080,
+          "minute": "60",
+          "bin": 4
+        },
+        {
+          "team": 4139029080,
+          "minute": "75",
+          "bin": 5
+        }
+      ],
+      "firstScorer": 2054050316,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879217",
+      "date": "2026-12-02T20:15Z",
+      "home": 1297411068,
+      "away": 1720017301,
+      "hg": 2,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1297411068,
+          "minute": "30",
+          "bin": 1
+        },
+        {
+          "team": 1297411068,
+          "minute": "85",
+          "bin": 6
+        },
+        {
+          "team": 1720017301,
+          "minute": "88",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1297411068,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879223",
+      "date": "2026-12-02T20:15Z",
+      "home": 1927203410,
+      "away": 2330524003,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
     }
   ],
-  "completedMatches": 121,
+  "completedMatches": 129,
   "excluded": []
 }
