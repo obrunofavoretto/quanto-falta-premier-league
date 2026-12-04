@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-03T11:13:19.925161+00:00",
+  "fetchedAt": "2026-12-04T07:42:16.560997+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -78,13 +78,23 @@
       "sourceId": "357"
     },
     {
+      "id": 2608249282,
+      "name": "Tottenham Hotspur",
+      "points": 19,
+      "played": 13,
+      "goalsFor": 15,
+      "goalsAgainst": 12,
+      "position": 8,
+      "sourceId": "367"
+    },
+    {
       "id": 1379034432,
       "name": "Chelsea",
       "points": 19,
       "played": 13,
       "goalsFor": 24,
       "goalsAgainst": 24,
-      "position": 8,
+      "position": 9,
       "sourceId": "363"
     },
     {
@@ -94,7 +104,7 @@
       "played": 13,
       "goalsFor": 18,
       "goalsAgainst": 19,
-      "position": 9,
+      "position": 10,
       "sourceId": "361"
     },
     {
@@ -104,18 +114,8 @@
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 14,
-      "position": 10,
-      "sourceId": "306"
-    },
-    {
-      "id": 2608249282,
-      "name": "Tottenham Hotspur",
-      "points": 18,
-      "played": 12,
-      "goalsFor": 14,
-      "goalsAgainst": 11,
       "position": 11,
-      "sourceId": "367"
+      "sourceId": "306"
     },
     {
       "id": 4139029080,
@@ -158,24 +158,24 @@
       "sourceId": "393"
     },
     {
+      "id": 1418042351,
+      "name": "Fulham",
+      "points": 12,
+      "played": 13,
+      "goalsFor": 13,
+      "goalsAgainst": 16,
+      "position": 16,
+      "sourceId": "370"
+    },
+    {
       "id": 3396454865,
       "name": "Ipswich Town",
       "points": 12,
       "played": 13,
       "goalsFor": 17,
       "goalsAgainst": 26,
-      "position": 16,
-      "sourceId": "373"
-    },
-    {
-      "id": 1418042351,
-      "name": "Fulham",
-      "points": 11,
-      "played": 12,
-      "goalsFor": 12,
-      "goalsAgainst": 15,
       "position": 17,
-      "sourceId": "370"
+      "sourceId": "373"
     },
     {
       "id": 3563134987,

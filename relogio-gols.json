@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-03T11:13:19.925161+00:00",
+  "fetchedAt": "2026-12-04T07:42:16.560997+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -59,6 +59,12 @@
       "completed": 13
     },
     {
+      "id": 2608249282,
+      "name": "Tottenham Hotspur",
+      "sourceId": "367",
+      "completed": 13
+    },
+    {
       "id": 1379034432,
       "name": "Chelsea",
       "sourceId": "363",
@@ -75,12 +81,6 @@
       "name": "Hull City",
       "sourceId": "306",
       "completed": 13
-    },
-    {
-      "id": 2608249282,
-      "name": "Tottenham Hotspur",
-      "sourceId": "367",
-      "completed": 12
     },
     {
       "id": 4139029080,
@@ -107,16 +107,16 @@
       "completed": 13
     },
     {
+      "id": 1418042351,
+      "name": "Fulham",
+      "sourceId": "370",
+      "completed": 13
+    },
+    {
       "id": 3396454865,
       "name": "Ipswich Town",
       "sourceId": "373",
       "completed": 13
-    },
-    {
-      "id": 1418042351,
-      "name": "Fulham",
-      "sourceId": "370",
-      "completed": 12
     },
     {
       "id": 3563134987,
@@ -3457,8 +3457,30 @@
       "goals": [],
       "firstScorer": null,
       "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401878749",
+      "date": "2026-12-03T20:00Z",
+      "home": 2608249282,
+      "away": 1418042351,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 1418042351,
+          "minute": "21",
+          "bin": 1
+        },
+        {
+          "team": 2608249282,
+          "minute": "60",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 1418042351,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 129,
+  "completedMatches": 130,
   "excluded": []
 }
