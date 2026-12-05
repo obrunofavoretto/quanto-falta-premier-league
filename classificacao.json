@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-05T07:15:41.211772+00:00",
+  "fetchedAt": "2026-12-05T16:59:08.992019+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -31,9 +31,9 @@
       "id": 3776193425,
       "name": "Liverpool",
       "points": 25,
-      "played": 13,
+      "played": 14,
       "goalsFor": 21,
-      "goalsAgainst": 12,
+      "goalsAgainst": 15,
       "position": 3,
       "sourceId": "364"
     },
@@ -48,13 +48,33 @@
       "sourceId": "331"
     },
     {
+      "id": 2318099650,
+      "name": "Leeds United",
+      "points": 23,
+      "played": 14,
+      "goalsFor": 19,
+      "goalsAgainst": 12,
+      "position": 5,
+      "sourceId": "357"
+    },
+    {
+      "id": 1379034432,
+      "name": "Chelsea",
+      "points": 22,
+      "played": 14,
+      "goalsFor": 27,
+      "goalsAgainst": 24,
+      "position": 6,
+      "sourceId": "363"
+    },
+    {
       "id": 1927203410,
       "name": "Bournemouth",
       "points": 22,
-      "played": 13,
+      "played": 14,
       "goalsFor": 20,
-      "goalsAgainst": 15,
-      "position": 5,
+      "goalsAgainst": 17,
+      "position": 7,
       "sourceId": "349"
     },
     {
@@ -64,18 +84,18 @@
       "played": 13,
       "goalsFor": 25,
       "goalsAgainst": 12,
-      "position": 6,
+      "position": 8,
       "sourceId": "337"
     },
     {
-      "id": 2318099650,
-      "name": "Leeds United",
-      "points": 20,
-      "played": 13,
-      "goalsFor": 17,
-      "goalsAgainst": 11,
-      "position": 7,
-      "sourceId": "357"
+      "id": 1624054493,
+      "name": "Hull City",
+      "points": 21,
+      "played": 14,
+      "goalsFor": 19,
+      "goalsAgainst": 14,
+      "position": 9,
+      "sourceId": "306"
     },
     {
       "id": 2608249282,
@@ -84,18 +104,8 @@
       "played": 13,
       "goalsFor": 15,
       "goalsAgainst": 12,
-      "position": 8,
+      "position": 10,
       "sourceId": "367"
-    },
-    {
-      "id": 1379034432,
-      "name": "Chelsea",
-      "points": 19,
-      "played": 13,
-      "goalsFor": 24,
-      "goalsAgainst": 24,
-      "position": 9,
-      "sourceId": "363"
     },
     {
       "id": 1297411068,
@@ -104,26 +114,16 @@
       "played": 13,
       "goalsFor": 18,
       "goalsAgainst": 19,
-      "position": 10,
-      "sourceId": "361"
-    },
-    {
-      "id": 1624054493,
-      "name": "Hull City",
-      "points": 18,
-      "played": 13,
-      "goalsFor": 17,
-      "goalsAgainst": 14,
       "position": 11,
-      "sourceId": "306"
+      "sourceId": "361"
     },
     {
       "id": 4139029080,
       "name": "Aston Villa",
-      "points": 18,
-      "played": 13,
-      "goalsFor": 18,
-      "goalsAgainst": 20,
+      "points": 19,
+      "played": 14,
+      "goalsFor": 21,
+      "goalsAgainst": 23,
       "position": 12,
       "sourceId": "362"
     },
@@ -171,9 +171,9 @@
       "id": 3396454865,
       "name": "Ipswich Town",
       "points": 12,
-      "played": 13,
-      "goalsFor": 17,
-      "goalsAgainst": 26,
+      "played": 14,
+      "goalsFor": 18,
+      "goalsAgainst": 28,
       "position": 17,
       "sourceId": "373"
     },
@@ -200,10 +200,10 @@
     {
       "id": 2140531550,
       "name": "Crystal Palace",
-      "points": 7,
-      "played": 13,
-      "goalsFor": 15,
-      "goalsAgainst": 32,
+      "points": 8,
+      "played": 14,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
       "position": 20,
       "sourceId": "384"
     }
