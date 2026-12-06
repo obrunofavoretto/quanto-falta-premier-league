@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-06T13:09:17.782751+00:00",
+  "fetchedAt": "2026-12-06T21:43:59.069851+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,13 +18,13 @@
         "goalsAgainst": 4
       },
       "away": {
-        "played": 7,
-        "points": 14,
+        "played": 8,
+        "points": 15,
         "wins": 4,
-        "draws": 2,
+        "draws": 3,
         "losses": 1,
-        "goalsFor": 8,
-        "goalsAgainst": 6
+        "goalsFor": 9,
+        "goalsAgainst": 7
       }
     },
     {
@@ -207,13 +207,13 @@
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "home": {
-        "played": 7,
-        "points": 11,
+        "played": 8,
+        "points": 12,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 7
+        "goalsFor": 11,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 6,
@@ -223,28 +223,6 @@
         "losses": 2,
         "goalsFor": 5,
         "goalsAgainst": 5
-      }
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "home": {
-        "played": 7,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 10
-      },
-      "away": {
-        "played": 6,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 8,
-        "goalsAgainst": 9
       }
     },
     {
@@ -270,16 +248,38 @@
       }
     },
     {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "home": {
+        "played": 8,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 10,
+        "goalsAgainst": 11
+      },
+      "away": {
+        "played": 6,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 8,
+        "goalsAgainst": 9
+      }
+    },
+    {
       "id": 2054050316,
       "name": "Everton",
       "home": {
-        "played": 6,
-        "points": 11,
+        "played": 7,
+        "points": 12,
         "wins": 3,
-        "draws": 2,
+        "draws": 3,
         "losses": 1,
-        "goalsFor": 9,
-        "goalsAgainst": 6
+        "goalsFor": 11,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 7,
@@ -348,13 +348,13 @@
         "goalsAgainst": 10
       },
       "away": {
-        "played": 7,
-        "points": 7,
+        "played": 8,
+        "points": 8,
         "wins": 1,
-        "draws": 4,
+        "draws": 5,
         "losses": 2,
-        "goalsFor": 5,
-        "goalsAgainst": 6
+        "goalsFor": 7,
+        "goalsAgainst": 8
       }
     },
     {
@@ -380,6 +380,28 @@
       }
     },
     {
+      "id": 3563134987,
+      "name": "Sunderland",
+      "home": {
+        "played": 6,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 2,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 8,
+        "points": 5,
+        "wins": 1,
+        "draws": 2,
+        "losses": 5,
+        "goalsFor": 8,
+        "goalsAgainst": 15
+      }
+    },
+    {
       "id": 1720017301,
       "name": "Manchester United",
       "home": {
@@ -399,28 +421,6 @@
         "losses": 4,
         "goalsFor": 5,
         "goalsAgainst": 14
-      }
-    },
-    {
-      "id": 3563134987,
-      "name": "Sunderland",
-      "home": {
-        "played": 6,
-        "points": 7,
-        "wins": 2,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 2,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 2,
-        "wins": 0,
-        "draws": 2,
-        "losses": 5,
-        "goalsFor": 7,
-        "goalsAgainst": 15
       }
     },
     {
