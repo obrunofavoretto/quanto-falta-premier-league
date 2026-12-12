@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-12T07:33:50.982403+00:00",
+  "fetchedAt": "2026-12-12T23:55:33.340929+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -26,13 +26,19 @@
       "id": 1247788217,
       "name": "Manchester City",
       "sourceId": "382",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3776193425,
       "name": "Liverpool",
       "sourceId": "364",
-      "completed": 14
+      "completed": 15
+    },
+    {
+      "id": 427353087,
+      "name": "Brentford",
+      "sourceId": "337",
+      "completed": 15
     },
     {
       "id": 2330524003,
@@ -44,25 +50,25 @@
       "id": 2318099650,
       "name": "Leeds United",
       "sourceId": "357",
-      "completed": 14
-    },
-    {
-      "id": 427353087,
-      "name": "Brentford",
-      "sourceId": "337",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 1379034432,
       "name": "Chelsea",
       "sourceId": "363",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 1927203410,
       "name": "Bournemouth",
       "sourceId": "349",
       "completed": 14
+    },
+    {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "sourceId": "361",
+      "completed": 15
     },
     {
       "id": 1624054493,
@@ -80,12 +86,6 @@
       "id": 4139029080,
       "name": "Aston Villa",
       "sourceId": "362",
-      "completed": 14
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "sourceId": "361",
       "completed": 14
     },
     {
@@ -110,19 +110,19 @@
       "id": 1418042351,
       "name": "Fulham",
       "sourceId": "370",
-      "completed": 14
-    },
-    {
-      "id": 3396454865,
-      "name": "Ipswich Town",
-      "sourceId": "373",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 3563134987,
       "name": "Sunderland",
       "sourceId": "366",
       "completed": 14
+    },
+    {
+      "id": 3396454865,
+      "name": "Ipswich Town",
+      "sourceId": "373",
+      "completed": 15
     },
     {
       "id": 1720017301,
@@ -3733,8 +3733,110 @@
       ],
       "firstScorer": 2608249282,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878743",
+      "date": "2026-12-12T15:00Z",
+      "home": 3776193425,
+      "away": 2318099650,
+      "hg": 0,
+      "ag": 0,
+      "goals": [],
+      "firstScorer": null,
+      "firstGoalStatus": "goalless"
+    },
+    {
+      "id": "401878744",
+      "date": "2026-12-12T15:00Z",
+      "home": 3396454865,
+      "away": 1297411068,
+      "hg": 0,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 1297411068,
+          "minute": "1",
+          "bin": 0
+        },
+        {
+          "team": 1297411068,
+          "minute": "7",
+          "bin": 0
+        },
+        {
+          "team": 1297411068,
+          "minute": "9",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 1297411068,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879206",
+      "date": "2026-12-12T15:00Z",
+      "home": 1418042351,
+      "away": 427353087,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 427353087,
+          "minute": "5",
+          "bin": 0
+        },
+        {
+          "team": 427353087,
+          "minute": "12",
+          "bin": 0
+        }
+      ],
+      "firstScorer": 427353087,
+      "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878742",
+      "date": "2026-12-12T17:30Z",
+      "home": 1247788217,
+      "away": 1379034432,
+      "hg": 3,
+      "ag": 3,
+      "goals": [
+        {
+          "team": 1379034432,
+          "minute": "20",
+          "bin": 1
+        },
+        {
+          "team": 1247788217,
+          "minute": "52",
+          "bin": 4
+        },
+        {
+          "team": 1247788217,
+          "minute": "62",
+          "bin": 5
+        },
+        {
+          "team": 1379034432,
+          "minute": "74",
+          "bin": 5
+        },
+        {
+          "team": 1379034432,
+          "minute": "78",
+          "bin": 6
+        },
+        {
+          "team": 1247788217,
+          "minute": "84",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 1379034432,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 140,
+  "completedMatches": 144,
   "excluded": []
 }
