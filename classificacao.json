@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:19:12.504344+00:00",
+  "fetchedAt": "2026-12-14T22:13:57.280305+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -58,13 +58,23 @@
       "sourceId": "337"
     },
     {
+      "id": 1624054493,
+      "name": "Hull City",
+      "points": 24,
+      "played": 15,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "position": 6,
+      "sourceId": "306"
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "points": 24,
       "played": 15,
       "goalsFor": 19,
       "goalsAgainst": 12,
-      "position": 6,
+      "position": 7,
       "sourceId": "357"
     },
     {
@@ -74,7 +84,7 @@
       "played": 15,
       "goalsFor": 30,
       "goalsAgainst": 27,
-      "position": 7,
+      "position": 8,
       "sourceId": "363"
     },
     {
@@ -84,7 +94,7 @@
       "played": 15,
       "goalsFor": 27,
       "goalsAgainst": 23,
-      "position": 8,
+      "position": 9,
       "sourceId": "362"
     },
     {
@@ -94,7 +104,7 @@
       "played": 15,
       "goalsFor": 21,
       "goalsAgainst": 20,
-      "position": 9,
+      "position": 10,
       "sourceId": "361"
     },
     {
@@ -104,26 +114,16 @@
       "played": 15,
       "goalsFor": 21,
       "goalsAgainst": 21,
-      "position": 10,
-      "sourceId": "349"
-    },
-    {
-      "id": 1624054493,
-      "name": "Hull City",
-      "points": 21,
-      "played": 14,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
       "position": 11,
-      "sourceId": "306"
+      "sourceId": "349"
     },
     {
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "points": 20,
-      "played": 14,
+      "played": 15,
       "goalsFor": 16,
-      "goalsAgainst": 13,
+      "goalsAgainst": 15,
       "position": 12,
       "sourceId": "367"
     },

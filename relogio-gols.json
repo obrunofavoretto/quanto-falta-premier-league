@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:19:12.504344+00:00",
+  "fetchedAt": "2026-12-14T22:13:57.280305+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -47,6 +47,12 @@
       "completed": 15
     },
     {
+      "id": 1624054493,
+      "name": "Hull City",
+      "sourceId": "306",
+      "completed": 15
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "sourceId": "357",
@@ -77,16 +83,10 @@
       "completed": 15
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
-      "sourceId": "306",
-      "completed": 14
-    },
-    {
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "sourceId": "367",
-      "completed": 14
+      "completed": 15
     },
     {
       "id": 2054050316,
@@ -4000,8 +4000,30 @@
       ],
       "firstScorer": 2140531550,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879205",
+      "date": "2026-12-14T20:00Z",
+      "home": 1624054493,
+      "away": 2608249282,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 1624054493,
+          "minute": "10",
+          "bin": 0
+        },
+        {
+          "team": 1624054493,
+          "minute": "21",
+          "bin": 1
+        }
+      ],
+      "firstScorer": 1624054493,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 149,
+  "completedMatches": 150,
   "excluded": []
 }

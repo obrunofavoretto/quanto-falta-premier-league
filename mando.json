@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:19:12.504344+00:00",
+  "fetchedAt": "2026-12-14T22:13:57.280305+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -116,6 +116,28 @@
       }
     },
     {
+      "id": 1624054493,
+      "name": "Hull City",
+      "home": {
+        "played": 8,
+        "points": 14,
+        "wins": 3,
+        "draws": 5,
+        "losses": 0,
+        "goalsFor": 12,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 7,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 9,
+        "goalsAgainst": 8
+      }
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "home": {
@@ -226,28 +248,6 @@
       }
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
-      "home": {
-        "played": 7,
-        "points": 11,
-        "wins": 2,
-        "draws": 5,
-        "losses": 0,
-        "goalsFor": 10,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 9,
-        "goalsAgainst": 8
-      }
-    },
-    {
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "home": {
@@ -260,13 +260,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 6,
+        "played": 7,
         "points": 8,
         "wins": 2,
         "draws": 2,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 5,
-        "goalsAgainst": 5
+        "goalsAgainst": 7
       }
     },
     {

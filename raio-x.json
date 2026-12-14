@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-14T04:19:12.504344+00:00",
+  "fetchedAt": "2026-12-14T22:13:57.280305+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -727,13 +727,157 @@
       "sourceId": "337"
     },
     {
+      "id": 1624054493,
+      "name": "Hull City",
+      "points": 24,
+      "played": 15,
+      "goalsFor": 21,
+      "goalsAgainst": 14,
+      "position": 6,
+      "recent": [
+        {
+          "id": "401879205",
+          "date": 1797278400000,
+          "home": "Hull City",
+          "away": "Tottenham Hotspur",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Tottenham Hotspur",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401879216",
+          "date": 1796482800000,
+          "home": "Bournemouth",
+          "away": "Hull City",
+          "hg": 0,
+          "ag": 2,
+          "points": 3,
+          "opponent": "Bournemouth",
+          "venue": "Fora",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401879220",
+          "date": 1796239800000,
+          "home": "Hull City",
+          "away": "Nottingham Forest",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Nottingham Forest",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401879230",
+          "date": 1795961100000,
+          "home": "Crystal Palace",
+          "away": "Hull City",
+          "hg": 2,
+          "ag": 3,
+          "points": 3,
+          "opponent": "Crystal Palace",
+          "venue": "Fora",
+          "score": "3–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401879234",
+          "date": 1795356000000,
+          "home": "Hull City",
+          "away": "Brighton & Hove Albion",
+          "hg": 2,
+          "ag": 0,
+          "points": 3,
+          "opponent": "Brighton & Hove Albion",
+          "venue": "Casa",
+          "score": "2–0",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401878760",
+          "date": 1794063600000,
+          "home": "Arsenal",
+          "away": "Hull City",
+          "hg": 1,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Arsenal",
+          "venue": "Fora",
+          "score": "0–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401878763",
+          "date": 1793458800000,
+          "home": "Hull City",
+          "away": "Ipswich Town",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Ipswich Town",
+          "venue": "Casa",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401878766",
+          "date": 1792936800000,
+          "home": "Hull City",
+          "away": "Brentford",
+          "hg": 1,
+          "ag": 1,
+          "points": 1,
+          "opponent": "Brentford",
+          "venue": "Casa",
+          "score": "1–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401878770",
+          "date": 1792245600000,
+          "home": "Fulham",
+          "away": "Hull City",
+          "hg": 1,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Fulham",
+          "venue": "Fora",
+          "score": "0–1",
+          "round": "Rodada a confirmar"
+        },
+        {
+          "id": "401878774",
+          "date": 1791723600000,
+          "home": "Hull City",
+          "away": "Everton",
+          "hg": 2,
+          "ag": 2,
+          "points": 1,
+          "opponent": "Everton",
+          "venue": "Casa",
+          "score": "2–2",
+          "round": "Rodada a confirmar"
+        }
+      ],
+      "lastMatchId": "401879205",
+      "lastMatchDate": 1797278400000,
+      "sourceId": "306"
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "points": 24,
       "played": 15,
       "goalsFor": 19,
       "goalsAgainst": 12,
-      "position": 6,
+      "position": 7,
       "recent": [
         {
           "id": "401878743",
@@ -877,7 +1021,7 @@
       "played": 15,
       "goalsFor": 30,
       "goalsAgainst": 27,
-      "position": 7,
+      "position": 8,
       "recent": [
         {
           "id": "401878742",
@@ -1021,7 +1165,7 @@
       "played": 15,
       "goalsFor": 27,
       "goalsAgainst": 23,
-      "position": 8,
+      "position": 9,
       "recent": [
         {
           "id": "401879208",
@@ -1165,7 +1309,7 @@
       "played": 15,
       "goalsFor": 21,
       "goalsAgainst": 20,
-      "position": 9,
+      "position": 10,
       "recent": [
         {
           "id": "401878744",
@@ -1309,7 +1453,7 @@
       "played": 15,
       "goalsFor": 21,
       "goalsAgainst": 21,
-      "position": 10,
+      "position": 11,
       "recent": [
         {
           "id": "401878746",
@@ -1447,158 +1591,27 @@
       "sourceId": "349"
     },
     {
-      "id": 1624054493,
-      "name": "Hull City",
-      "points": 21,
-      "played": 14,
-      "goalsFor": 19,
-      "goalsAgainst": 14,
-      "position": 11,
-      "recent": [
-        {
-          "id": "401879216",
-          "date": 1796482800000,
-          "home": "Bournemouth",
-          "away": "Hull City",
-          "hg": 0,
-          "ag": 2,
-          "points": 3,
-          "opponent": "Bournemouth",
-          "venue": "Fora",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401879220",
-          "date": 1796239800000,
-          "home": "Hull City",
-          "away": "Nottingham Forest",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Nottingham Forest",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401879230",
-          "date": 1795961100000,
-          "home": "Crystal Palace",
-          "away": "Hull City",
-          "hg": 2,
-          "ag": 3,
-          "points": 3,
-          "opponent": "Crystal Palace",
-          "venue": "Fora",
-          "score": "3–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401879234",
-          "date": 1795356000000,
-          "home": "Hull City",
-          "away": "Brighton & Hove Albion",
-          "hg": 2,
-          "ag": 0,
-          "points": 3,
-          "opponent": "Brighton & Hove Albion",
-          "venue": "Casa",
-          "score": "2–0",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401878760",
-          "date": 1794063600000,
-          "home": "Arsenal",
-          "away": "Hull City",
-          "hg": 1,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Arsenal",
-          "venue": "Fora",
-          "score": "0–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401878763",
-          "date": 1793458800000,
-          "home": "Hull City",
-          "away": "Ipswich Town",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Ipswich Town",
-          "venue": "Casa",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401878766",
-          "date": 1792936800000,
-          "home": "Hull City",
-          "away": "Brentford",
-          "hg": 1,
-          "ag": 1,
-          "points": 1,
-          "opponent": "Brentford",
-          "venue": "Casa",
-          "score": "1–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401878770",
-          "date": 1792245600000,
-          "home": "Fulham",
-          "away": "Hull City",
-          "hg": 1,
-          "ag": 0,
-          "points": 0,
-          "opponent": "Fulham",
-          "venue": "Fora",
-          "score": "0–1",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401878774",
-          "date": 1791723600000,
-          "home": "Hull City",
-          "away": "Everton",
-          "hg": 2,
-          "ag": 2,
-          "points": 1,
-          "opponent": "Everton",
-          "venue": "Casa",
-          "score": "2–2",
-          "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401879271",
-          "date": 1789826400000,
-          "home": "Newcastle United",
-          "away": "Hull City",
-          "hg": 2,
-          "ag": 1,
-          "points": 0,
-          "opponent": "Newcastle United",
-          "venue": "Fora",
-          "score": "1–2",
-          "round": "Rodada a confirmar"
-        }
-      ],
-      "lastMatchId": "401879216",
-      "lastMatchDate": 1796482800000,
-      "sourceId": "306"
-    },
-    {
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "points": 20,
-      "played": 14,
+      "played": 15,
       "goalsFor": 16,
-      "goalsAgainst": 13,
+      "goalsAgainst": 15,
       "position": 12,
       "recent": [
+        {
+          "id": "401879205",
+          "date": 1797278400000,
+          "home": "Hull City",
+          "away": "Tottenham Hotspur",
+          "hg": 2,
+          "ag": 0,
+          "points": 0,
+          "opponent": "Hull City",
+          "venue": "Fora",
+          "score": "0–2",
+          "round": "Rodada a confirmar"
+        },
         {
           "id": "401879209",
           "date": 1796574600000,
@@ -1715,23 +1728,10 @@
           "venue": "Fora",
           "score": "1–1",
           "round": "Rodada a confirmar"
-        },
-        {
-          "id": "401879269",
-          "date": 1789817400000,
-          "home": "Tottenham Hotspur",
-          "away": "Aston Villa",
-          "hg": 2,
-          "ag": 3,
-          "points": 0,
-          "opponent": "Aston Villa",
-          "venue": "Casa",
-          "score": "2–3",
-          "round": "Rodada a confirmar"
         }
       ],
-      "lastMatchId": "401879209",
-      "lastMatchDate": 1796574600000,
+      "lastMatchId": "401879205",
+      "lastMatchDate": 1797278400000,
       "sourceId": "367"
     },
     {
@@ -3009,6 +3009,14 @@
       "status": "pending"
     },
     {
+      "id": "1247788217-1624054493",
+      "home": 1247788217,
+      "away": 1624054493,
+      "date": 1797692400000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
       "id": "1247788217-4139029080",
       "home": 1247788217,
       "away": 4139029080,
@@ -3023,14 +3031,6 @@
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
-    },
-    {
-      "id": "1247788217-1624054493",
-      "home": 1247788217,
-      "away": 1624054493,
-      "date": 1797692400000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
     },
     {
       "id": "1247788217-2608249282",
@@ -3089,6 +3089,14 @@
       "status": "pending"
     },
     {
+      "id": "2330524003-1624054493",
+      "home": 2330524003,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2330524003-1379034432",
       "home": 2330524003,
       "away": 1379034432,
@@ -3100,14 +3108,6 @@
       "id": "2330524003-1927203410",
       "home": 2330524003,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "2330524003-1624054493",
-      "home": 2330524003,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3177,6 +3177,14 @@
       "status": "pending"
     },
     {
+      "id": "3776193425-1624054493",
+      "home": 3776193425,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3776193425-1379034432",
       "home": 3776193425,
       "away": 1379034432,
@@ -3204,14 +3212,6 @@
       "id": "3776193425-1927203410",
       "home": 3776193425,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3776193425-1624054493",
-      "home": 3776193425,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3265,6 +3265,14 @@
       "status": "pending"
     },
     {
+      "id": "427353087-1624054493",
+      "home": 427353087,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "427353087-2318099650",
       "home": 427353087,
       "away": 2318099650,
@@ -3292,14 +3300,6 @@
       "id": "427353087-1927203410",
       "home": 427353087,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "427353087-1624054493",
-      "home": 427353087,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3345,6 +3345,94 @@
       "status": "pending"
     },
     {
+      "id": "1624054493-3677107027",
+      "home": 1624054493,
+      "away": 3677107027,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-1247788217",
+      "home": 1624054493,
+      "away": 1247788217,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-3776193425",
+      "home": 1624054493,
+      "away": 3776193425,
+      "date": 1798306200000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
+      "id": "1624054493-2318099650",
+      "home": 1624054493,
+      "away": 2318099650,
+      "date": 1798572600000,
+      "round": "Rodada a confirmar",
+      "status": "scheduled"
+    },
+    {
+      "id": "1624054493-1379034432",
+      "home": 1624054493,
+      "away": 1379034432,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-1297411068",
+      "home": 1624054493,
+      "away": 1297411068,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-1927203410",
+      "home": 1624054493,
+      "away": 1927203410,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-1794067481",
+      "home": 1624054493,
+      "away": 1794067481,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-1418042351",
+      "home": 1624054493,
+      "away": 1418042351,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-3563134987",
+      "home": 1624054493,
+      "away": 3563134987,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
+      "id": "1624054493-2140531550",
+      "home": 1624054493,
+      "away": 2140531550,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2318099650-3677107027",
       "home": 2318099650,
       "away": 3677107027,
@@ -3377,6 +3465,14 @@
       "status": "pending"
     },
     {
+      "id": "2318099650-1624054493",
+      "home": 2318099650,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2318099650-1379034432",
       "home": 2318099650,
       "away": 1379034432,
@@ -3396,14 +3492,6 @@
       "id": "2318099650-1927203410",
       "home": 2318099650,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "2318099650-1624054493",
-      "home": 2318099650,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3545,6 +3633,14 @@
       "status": "scheduled"
     },
     {
+      "id": "4139029080-1624054493",
+      "home": 4139029080,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "4139029080-2318099650",
       "home": 4139029080,
       "away": 2318099650,
@@ -3572,14 +3668,6 @@
       "id": "4139029080-1927203410",
       "home": 4139029080,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "4139029080-1624054493",
-      "home": 4139029080,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -3793,102 +3881,6 @@
       "status": "pending"
     },
     {
-      "id": "1624054493-3677107027",
-      "home": 1624054493,
-      "away": 3677107027,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-1247788217",
-      "home": 1624054493,
-      "away": 1247788217,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-3776193425",
-      "home": 1624054493,
-      "away": 3776193425,
-      "date": 1798306200000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "1624054493-2318099650",
-      "home": 1624054493,
-      "away": 2318099650,
-      "date": 1798572600000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "1624054493-1379034432",
-      "home": 1624054493,
-      "away": 1379034432,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-1297411068",
-      "home": 1624054493,
-      "away": 1297411068,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-1927203410",
-      "home": 1624054493,
-      "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-2608249282",
-      "home": 1624054493,
-      "away": 2608249282,
-      "date": 1797278400000,
-      "round": "Rodada a confirmar",
-      "status": "scheduled"
-    },
-    {
-      "id": "1624054493-1794067481",
-      "home": 1624054493,
-      "away": 1794067481,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-1418042351",
-      "home": 1624054493,
-      "away": 1418042351,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-3563134987",
-      "home": 1624054493,
-      "away": 3563134987,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1624054493-2140531550",
-      "home": 1624054493,
-      "away": 2140531550,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
       "id": "2608249282-1247788217",
       "home": 2608249282,
       "away": 1247788217,
@@ -3921,6 +3913,14 @@
       "status": "pending"
     },
     {
+      "id": "2608249282-1624054493",
+      "home": 2608249282,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2608249282-2318099650",
       "home": 2608249282,
       "away": 2318099650,
@@ -3943,14 +3943,6 @@
       "date": 1798297200000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
-    },
-    {
-      "id": "2608249282-1624054493",
-      "home": 2608249282,
-      "away": 1624054493,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
     },
     {
       "id": "2608249282-3231051264",
@@ -4009,6 +4001,14 @@
       "status": "pending"
     },
     {
+      "id": "2054050316-1624054493",
+      "home": 2054050316,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "2054050316-2318099650",
       "home": 2054050316,
       "away": 2318099650,
@@ -4036,14 +4036,6 @@
       "id": "2054050316-1927203410",
       "home": 2054050316,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "2054050316-1624054493",
-      "home": 2054050316,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4089,6 +4081,14 @@
       "status": "pending"
     },
     {
+      "id": "3231051264-1624054493",
+      "home": 3231051264,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3231051264-4139029080",
       "home": 3231051264,
       "away": 4139029080,
@@ -4108,14 +4108,6 @@
       "id": "3231051264-1927203410",
       "home": 3231051264,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3231051264-1624054493",
-      "home": 3231051264,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4377,6 +4369,14 @@
       "status": "pending"
     },
     {
+      "id": "3563134987-1624054493",
+      "home": 3563134987,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3563134987-4139029080",
       "home": 3563134987,
       "away": 4139029080,
@@ -4396,14 +4396,6 @@
       "id": "3563134987-1927203410",
       "home": 3563134987,
       "away": 1927203410,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "3563134987-1624054493",
-      "home": 3563134987,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
@@ -4481,6 +4473,14 @@
       "status": "scheduled"
     },
     {
+      "id": "3396454865-1624054493",
+      "home": 3396454865,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "3396454865-2318099650",
       "home": 3396454865,
       "away": 2318099650,
@@ -4495,14 +4495,6 @@
       "date": 1798661700000,
       "round": "Rodada a confirmar",
       "status": "scheduled"
-    },
-    {
-      "id": "3396454865-1624054493",
-      "home": 3396454865,
-      "away": 1624054493,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
     },
     {
       "id": "3396454865-2608249282",
@@ -4569,6 +4561,14 @@
       "status": "pending"
     },
     {
+      "id": "1720017301-1624054493",
+      "home": 1720017301,
+      "away": 1624054493,
+      "date": null,
+      "round": "Rodada a confirmar",
+      "status": "pending"
+    },
+    {
       "id": "1720017301-2318099650",
       "home": 1720017301,
       "away": 2318099650,
@@ -4588,14 +4588,6 @@
       "id": "1720017301-1297411068",
       "home": 1720017301,
       "away": 1297411068,
-      "date": null,
-      "round": "Rodada a confirmar",
-      "status": "pending"
-    },
-    {
-      "id": "1720017301-1624054493",
-      "home": 1720017301,
-      "away": 1624054493,
       "date": null,
       "round": "Rodada a confirmar",
       "status": "pending"
