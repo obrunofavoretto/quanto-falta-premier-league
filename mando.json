@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-13T12:59:18.150903+00:00",
+  "fetchedAt": "2026-12-14T04:19:12.504344+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -9,13 +9,13 @@
       "id": 3677107027,
       "name": "Arsenal",
       "home": {
-        "played": 6,
-        "points": 16,
-        "wins": 5,
+        "played": 7,
+        "points": 19,
+        "wins": 6,
         "draws": 1,
         "losses": 0,
-        "goalsFor": 12,
-        "goalsAgainst": 4
+        "goalsFor": 16,
+        "goalsAgainst": 5
       },
       "away": {
         "played": 8,
@@ -47,6 +47,28 @@
         "losses": 2,
         "goalsFor": 13,
         "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "home": {
+        "played": 7,
+        "points": 16,
+        "wins": 5,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 17,
+        "goalsAgainst": 3
+      },
+      "away": {
+        "played": 8,
+        "points": 11,
+        "wins": 3,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 11,
+        "goalsAgainst": 8
       }
     },
     {
@@ -90,28 +112,6 @@
         "draws": 4,
         "losses": 1,
         "goalsFor": 12,
-        "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "home": {
-        "played": 6,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 15,
-        "goalsAgainst": 2
-      },
-      "away": {
-        "played": 8,
-        "points": 11,
-        "wins": 3,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 11,
         "goalsAgainst": 8
       }
     },
@@ -160,25 +160,25 @@
       }
     },
     {
-      "id": 1927203410,
-      "name": "Bournemouth",
+      "id": 4139029080,
+      "name": "Aston Villa",
       "home": {
         "played": 8,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 9,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 6,
         "points": 10,
-        "wins": 3,
-        "draws": 1,
+        "wins": 2,
+        "draws": 4,
         "losses": 2,
         "goalsFor": 11,
         "goalsAgainst": 11
+      },
+      "away": {
+        "played": 7,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 1,
+        "goalsFor": 16,
+        "goalsAgainst": 12
       }
     },
     {
@@ -201,6 +201,28 @@
         "losses": 2,
         "goalsFor": 11,
         "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 1927203410,
+      "name": "Bournemouth",
+      "home": {
+        "played": 8,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 9,
+        "goalsAgainst": 6
+      },
+      "away": {
+        "played": 7,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 12,
+        "goalsAgainst": 15
       }
     },
     {
@@ -248,28 +270,6 @@
       }
     },
     {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "home": {
-        "played": 8,
-        "points": 10,
-        "wins": 2,
-        "draws": 4,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 6,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 1,
-        "goalsFor": 10,
-        "goalsAgainst": 12
-      }
-    },
-    {
       "id": 2054050316,
       "name": "Everton",
       "home": {
@@ -282,35 +282,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 3,
-        "goalsFor": 5,
-        "goalsAgainst": 11
-      }
-    },
-    {
-      "id": 1794067481,
-      "name": "Coventry City",
-      "home": {
-        "played": 7,
-        "points": 12,
-        "wins": 4,
-        "draws": 0,
-        "losses": 3,
-        "goalsFor": 12,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 7,
-        "points": 3,
-        "wins": 1,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 4,
-        "goalsAgainst": 16
+        "losses": 4,
+        "goalsFor": 6,
+        "goalsAgainst": 13
       }
     },
     {
@@ -326,13 +304,35 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 7,
-        "points": 6,
+        "played": 8,
+        "points": 7,
         "wins": 1,
-        "draws": 3,
+        "draws": 4,
         "losses": 3,
-        "goalsFor": 7,
-        "goalsAgainst": 12
+        "goalsFor": 9,
+        "goalsAgainst": 14
+      }
+    },
+    {
+      "id": 1794067481,
+      "name": "Coventry City",
+      "home": {
+        "played": 8,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 4,
+        "goalsFor": 12,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "played": 7,
+        "points": 3,
+        "wins": 1,
+        "draws": 0,
+        "losses": 6,
+        "goalsFor": 4,
+        "goalsAgainst": 16
       }
     },
     {
@@ -361,13 +361,13 @@
       "id": 3563134987,
       "name": "Sunderland",
       "home": {
-        "played": 6,
-        "points": 7,
+        "played": 7,
+        "points": 8,
         "wins": 2,
-        "draws": 1,
+        "draws": 2,
         "losses": 3,
-        "goalsFor": 2,
-        "goalsAgainst": 6
+        "goalsFor": 4,
+        "goalsAgainst": 8
       },
       "away": {
         "played": 8,
@@ -414,26 +414,26 @@
         "goalsAgainst": 16
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 3,
         "wins": 0,
         "draws": 3,
-        "losses": 4,
-        "goalsFor": 5,
-        "goalsAgainst": 14
+        "losses": 5,
+        "goalsFor": 6,
+        "goalsAgainst": 16
       }
     },
     {
       "id": 2140531550,
       "name": "Crystal Palace",
       "home": {
-        "played": 6,
-        "points": 3,
-        "wins": 1,
+        "played": 7,
+        "points": 6,
+        "wins": 2,
         "draws": 0,
         "losses": 5,
-        "goalsFor": 9,
-        "goalsAgainst": 16
+        "goalsFor": 11,
+        "goalsAgainst": 17
       },
       "away": {
         "played": 8,
