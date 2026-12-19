@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-19T11:51:15.970355+00:00",
+  "fetchedAt": "2026-12-19T16:52:09.303882+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -44,7 +44,13 @@
       "id": 427353087,
       "name": "Brentford",
       "sourceId": "337",
-      "completed": 15
+      "completed": 16
+    },
+    {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "sourceId": "361",
+      "completed": 16
     },
     {
       "id": 1624054493,
@@ -68,12 +74,6 @@
       "id": 4139029080,
       "name": "Aston Villa",
       "sourceId": "362",
-      "completed": 15
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "sourceId": "361",
       "completed": 15
     },
     {
@@ -4022,8 +4022,45 @@
       ],
       "firstScorer": 1624054493,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879203",
+      "date": "2026-12-19T12:30Z",
+      "home": 427353087,
+      "away": 1297411068,
+      "hg": 1,
+      "ag": 4,
+      "goals": [
+        {
+          "team": 427353087,
+          "minute": "4",
+          "bin": 0
+        },
+        {
+          "team": 1297411068,
+          "minute": "34",
+          "bin": 2
+        },
+        {
+          "team": 1297411068,
+          "minute": "47",
+          "bin": 4
+        },
+        {
+          "team": 1297411068,
+          "minute": "51",
+          "bin": 4
+        },
+        {
+          "team": 1297411068,
+          "minute": "57",
+          "bin": 4
+        }
+      ],
+      "firstScorer": 427353087,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 150,
+  "completedMatches": 151,
   "excluded": []
 }

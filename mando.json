@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-19T11:51:15.970355+00:00",
+  "fetchedAt": "2026-12-19T16:52:09.303882+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -97,13 +97,13 @@
       "id": 427353087,
       "name": "Brentford",
       "home": {
-        "played": 8,
+        "played": 9,
         "points": 15,
         "wins": 4,
         "draws": 3,
-        "losses": 1,
-        "goalsFor": 16,
-        "goalsAgainst": 5
+        "losses": 2,
+        "goalsFor": 17,
+        "goalsAgainst": 9
       },
       "away": {
         "played": 7,
@@ -113,6 +113,28 @@
         "losses": 1,
         "goalsFor": 12,
         "goalsAgainst": 8
+      }
+    },
+    {
+      "id": 1297411068,
+      "name": "Newcastle United",
+      "home": {
+        "played": 8,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 10,
+        "goalsAgainst": 11
+      },
+      "away": {
+        "played": 8,
+        "points": 16,
+        "wins": 5,
+        "draws": 1,
+        "losses": 2,
+        "goalsFor": 15,
+        "goalsAgainst": 10
       }
     },
     {
@@ -201,28 +223,6 @@
         "losses": 1,
         "goalsFor": 16,
         "goalsAgainst": 12
-      }
-    },
-    {
-      "id": 1297411068,
-      "name": "Newcastle United",
-      "home": {
-        "played": 8,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 10,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 7,
-        "points": 13,
-        "wins": 4,
-        "draws": 1,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 9
       }
     },
     {
