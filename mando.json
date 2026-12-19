@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-19T16:52:09.303882+00:00",
+  "fetchedAt": "2026-12-19T20:10:04.843772+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -31,13 +31,13 @@
       "id": 1247788217,
       "name": "Manchester City",
       "home": {
-        "played": 8,
-        "points": 17,
-        "wins": 5,
+        "played": 9,
+        "points": 20,
+        "wins": 6,
         "draws": 2,
         "losses": 1,
-        "goalsFor": 17,
-        "goalsAgainst": 11
+        "goalsFor": 19,
+        "goalsAgainst": 12
       },
       "away": {
         "played": 7,
@@ -47,6 +47,28 @@
         "losses": 2,
         "goalsFor": 13,
         "goalsAgainst": 9
+      }
+    },
+    {
+      "id": 3776193425,
+      "name": "Liverpool",
+      "home": {
+        "played": 9,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 2,
+        "goalsFor": 12,
+        "goalsAgainst": 8
+      },
+      "away": {
+        "played": 7,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 1,
+        "goalsFor": 11,
+        "goalsAgainst": 8
       }
     },
     {
@@ -72,24 +94,24 @@
       }
     },
     {
-      "id": 3776193425,
-      "name": "Liverpool",
+      "id": 2318099650,
+      "name": "Leeds United",
       "home": {
         "played": 8,
-        "points": 12,
-        "wins": 3,
+        "points": 18,
+        "wins": 5,
         "draws": 3,
-        "losses": 2,
-        "goalsFor": 10,
-        "goalsAgainst": 7
+        "losses": 0,
+        "goalsFor": 15,
+        "goalsAgainst": 4
       },
       "away": {
-        "played": 7,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 1,
-        "goalsFor": 11,
+        "played": 8,
+        "points": 9,
+        "wins": 2,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 7,
         "goalsAgainst": 8
       }
     },
@@ -150,35 +172,13 @@
         "goalsAgainst": 6
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 10,
         "wins": 3,
         "draws": 1,
-        "losses": 3,
-        "goalsFor": 9,
-        "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 2318099650,
-      "name": "Leeds United",
-      "home": {
-        "played": 7,
-        "points": 15,
-        "wins": 4,
-        "draws": 3,
-        "losses": 0,
-        "goalsFor": 12,
-        "goalsAgainst": 4
-      },
-      "away": {
-        "played": 8,
-        "points": 9,
-        "wins": 2,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 7,
-        "goalsAgainst": 8
+        "losses": 4,
+        "goalsFor": 10,
+        "goalsAgainst": 10
       }
     },
     {
@@ -204,6 +204,28 @@
       }
     },
     {
+      "id": 1927203410,
+      "name": "Bournemouth",
+      "home": {
+        "played": 9,
+        "points": 13,
+        "wins": 3,
+        "draws": 4,
+        "losses": 2,
+        "goalsFor": 10,
+        "goalsAgainst": 7
+      },
+      "away": {
+        "played": 7,
+        "points": 10,
+        "wins": 3,
+        "draws": 1,
+        "losses": 3,
+        "goalsFor": 12,
+        "goalsAgainst": 15
+      }
+    },
+    {
       "id": 4139029080,
       "name": "Aston Villa",
       "home": {
@@ -226,28 +248,6 @@
       }
     },
     {
-      "id": 1927203410,
-      "name": "Bournemouth",
-      "home": {
-        "played": 8,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 2,
-        "goalsFor": 9,
-        "goalsAgainst": 6
-      },
-      "away": {
-        "played": 7,
-        "points": 10,
-        "wins": 3,
-        "draws": 1,
-        "losses": 3,
-        "goalsFor": 12,
-        "goalsAgainst": 15
-      }
-    },
-    {
       "id": 2608249282,
       "name": "Tottenham Hotspur",
       "home": {
@@ -260,13 +260,13 @@
         "goalsAgainst": 8
       },
       "away": {
-        "played": 7,
+        "played": 8,
         "points": 8,
         "wins": 2,
         "draws": 2,
-        "losses": 3,
-        "goalsFor": 5,
-        "goalsAgainst": 7
+        "losses": 4,
+        "goalsFor": 6,
+        "goalsAgainst": 9
       }
     },
     {
@@ -292,6 +292,28 @@
       }
     },
     {
+      "id": 1794067481,
+      "name": "Coventry City",
+      "home": {
+        "played": 8,
+        "points": 12,
+        "wins": 4,
+        "draws": 0,
+        "losses": 4,
+        "goalsFor": 12,
+        "goalsAgainst": 17
+      },
+      "away": {
+        "played": 8,
+        "points": 4,
+        "wins": 1,
+        "draws": 1,
+        "losses": 6,
+        "goalsFor": 5,
+        "goalsAgainst": 17
+      }
+    },
+    {
       "id": 3231051264,
       "name": "Nottingham Forest",
       "home": {
@@ -314,28 +336,6 @@
       }
     },
     {
-      "id": 1794067481,
-      "name": "Coventry City",
-      "home": {
-        "played": 8,
-        "points": 12,
-        "wins": 4,
-        "draws": 0,
-        "losses": 4,
-        "goalsFor": 12,
-        "goalsAgainst": 17
-      },
-      "away": {
-        "played": 7,
-        "points": 3,
-        "wins": 1,
-        "draws": 0,
-        "losses": 6,
-        "goalsFor": 4,
-        "goalsAgainst": 16
-      }
-    },
-    {
       "id": 1418042351,
       "name": "Fulham",
       "home": {
@@ -348,13 +348,13 @@
         "goalsAgainst": 12
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 8,
         "wins": 1,
         "draws": 5,
-        "losses": 2,
+        "losses": 3,
         "goalsFor": 7,
-        "goalsAgainst": 8
+        "goalsAgainst": 11
       }
     },
     {
