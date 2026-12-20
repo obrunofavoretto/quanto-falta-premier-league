@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-20T16:01:53.037969+00:00",
+  "fetchedAt": "2026-12-20T19:55:38.663579+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,10 +10,10 @@
     {
       "id": 3677107027,
       "name": "Arsenal",
-      "points": 34,
-      "played": 15,
-      "goalsFor": 25,
-      "goalsAgainst": 12,
+      "points": 37,
+      "played": 16,
+      "goalsFor": 28,
+      "goalsAgainst": 14,
       "position": 1,
       "sourceId": "359"
     },
@@ -28,24 +28,24 @@
       "sourceId": "382"
     },
     {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "points": 30,
+      "played": 16,
+      "goalsFor": 32,
+      "goalsAgainst": 11,
+      "position": 3,
+      "sourceId": "331"
+    },
+    {
       "id": 3776193425,
       "name": "Liverpool",
       "points": 29,
       "played": 16,
       "goalsFor": 23,
       "goalsAgainst": 16,
-      "position": 3,
-      "sourceId": "364"
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "points": 27,
-      "played": 15,
-      "goalsFor": 28,
-      "goalsAgainst": 11,
       "position": 4,
-      "sourceId": "331"
+      "sourceId": "364"
     },
     {
       "id": 2318099650,
@@ -128,13 +128,23 @@
       "sourceId": "367"
     },
     {
-      "id": 2054050316,
-      "name": "Everton",
+      "id": 3231051264,
+      "name": "Nottingham Forest",
       "points": 18,
-      "played": 15,
+      "played": 16,
       "goalsFor": 17,
       "goalsAgainst": 21,
       "position": 13,
+      "sourceId": "393"
+    },
+    {
+      "id": 2054050316,
+      "name": "Everton",
+      "points": 18,
+      "played": 16,
+      "goalsFor": 18,
+      "goalsAgainst": 23,
+      "position": 14,
       "sourceId": "368"
     },
     {
@@ -144,18 +154,18 @@
       "played": 16,
       "goalsFor": 17,
       "goalsAgainst": 34,
-      "position": 14,
+      "position": 15,
       "sourceId": "388"
     },
     {
-      "id": 3231051264,
-      "name": "Nottingham Forest",
-      "points": 15,
-      "played": 15,
-      "goalsFor": 15,
-      "goalsAgainst": 20,
-      "position": 15,
-      "sourceId": "393"
+      "id": 3563134987,
+      "name": "Sunderland",
+      "points": 14,
+      "played": 16,
+      "goalsFor": 14,
+      "goalsAgainst": 25,
+      "position": 16,
+      "sourceId": "366"
     },
     {
       "id": 1418042351,
@@ -164,48 +174,38 @@
       "played": 16,
       "goalsFor": 15,
       "goalsAgainst": 23,
-      "position": 16,
+      "position": 17,
       "sourceId": "370"
     },
     {
-      "id": 3563134987,
-      "name": "Sunderland",
-      "points": 13,
-      "played": 15,
-      "goalsFor": 12,
-      "goalsAgainst": 23,
-      "position": 17,
-      "sourceId": "366"
+      "id": 2140531550,
+      "name": "Crystal Palace",
+      "points": 12,
+      "played": 16,
+      "goalsFor": 22,
+      "goalsAgainst": 38,
+      "position": 18,
+      "sourceId": "384"
     },
     {
       "id": 3396454865,
       "name": "Ipswich Town",
       "points": 12,
-      "played": 15,
+      "played": 16,
       "goalsFor": 18,
-      "goalsAgainst": 31,
-      "position": 18,
+      "goalsAgainst": 35,
+      "position": 19,
       "sourceId": "373"
     },
     {
       "id": 1720017301,
       "name": "Manchester United",
       "points": 11,
-      "played": 15,
-      "goalsFor": 19,
-      "goalsAgainst": 32,
-      "position": 19,
-      "sourceId": "360"
-    },
-    {
-      "id": 2140531550,
-      "name": "Crystal Palace",
-      "points": 11,
-      "played": 15,
-      "goalsFor": 20,
-      "goalsAgainst": 36,
+      "played": 16,
+      "goalsFor": 21,
+      "goalsAgainst": 35,
       "position": 20,
-      "sourceId": "384"
+      "sourceId": "360"
     }
   ]
 }
