@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-20T10:41:38.936516+00:00",
+  "fetchedAt": "2026-12-20T16:01:53.037969+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -3228,9 +3228,9 @@
       "id": "2330524003-3396454865",
       "home": 2330524003,
       "away": 3396454865,
-      "date": 1797775200000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "2330524003-1720017301",
@@ -4164,9 +4164,9 @@
       "id": "3231051264-2054050316",
       "home": 3231051264,
       "away": 2054050316,
-      "date": 1797775200000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "3231051264-1418042351",
@@ -4396,9 +4396,9 @@
       "id": "3563134987-2140531550",
       "home": 3563134987,
       "away": 2140531550,
-      "date": 1797775200000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "3396454865-3677107027",
