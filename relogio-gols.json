@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-21T21:36:52.987158+00:00",
+  "fetchedAt": "2026-12-22T03:12:32.767836+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -53,6 +53,12 @@
       "completed": 16
     },
     {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "sourceId": "362",
+      "completed": 16
+    },
+    {
       "id": 1297411068,
       "name": "Newcastle United",
       "sourceId": "361",
@@ -68,19 +74,13 @@
       "id": 1379034432,
       "name": "Chelsea",
       "sourceId": "363",
-      "completed": 15
+      "completed": 16
     },
     {
       "id": 1927203410,
       "name": "Bournemouth",
       "sourceId": "349",
       "completed": 16
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "sourceId": "362",
-      "completed": 15
     },
     {
       "id": 2608249282,
@@ -4290,8 +4290,30 @@
       ],
       "firstScorer": 3677107027,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401879202",
+      "date": "2026-12-21T20:00Z",
+      "home": 1379034432,
+      "away": 4139029080,
+      "hg": 0,
+      "ag": 2,
+      "goals": [
+        {
+          "team": 4139029080,
+          "minute": "9",
+          "bin": 0
+        },
+        {
+          "team": 4139029080,
+          "minute": "37",
+          "bin": 2
+        }
+      ],
+      "firstScorer": 4139029080,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 159,
+  "completedMatches": 160,
   "excluded": []
 }
