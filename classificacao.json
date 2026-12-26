@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-26T09:39:37.163575+00:00",
+  "fetchedAt": "2026-12-26T16:11:04.206178+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -48,13 +48,23 @@
       "sourceId": "364"
     },
     {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "points": 28,
+      "played": 17,
+      "goalsFor": 31,
+      "goalsAgainst": 23,
+      "position": 5,
+      "sourceId": "362"
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "points": 27,
-      "played": 16,
+      "played": 17,
       "goalsFor": 22,
-      "goalsAgainst": 12,
-      "position": 5,
+      "goalsAgainst": 14,
+      "position": 6,
       "sourceId": "357"
     },
     {
@@ -64,18 +74,8 @@
       "played": 16,
       "goalsFor": 29,
       "goalsAgainst": 17,
-      "position": 6,
-      "sourceId": "337"
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "points": 25,
-      "played": 16,
-      "goalsFor": 29,
-      "goalsAgainst": 23,
       "position": 7,
-      "sourceId": "362"
+      "sourceId": "337"
     },
     {
       "id": 1297411068,

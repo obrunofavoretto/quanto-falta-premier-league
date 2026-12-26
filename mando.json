@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-26T09:39:37.163575+00:00",
+  "fetchedAt": "2026-12-26T16:11:04.206178+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -94,6 +94,28 @@
       }
     },
     {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "home": {
+        "played": 9,
+        "points": 13,
+        "wins": 3,
+        "draws": 4,
+        "losses": 2,
+        "goalsFor": 13,
+        "goalsAgainst": 11
+      },
+      "away": {
+        "played": 8,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 1,
+        "goalsFor": 18,
+        "goalsAgainst": 12
+      }
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "home": {
@@ -106,13 +128,13 @@
         "goalsAgainst": 4
       },
       "away": {
-        "played": 8,
+        "played": 9,
         "points": 9,
         "wins": 2,
         "draws": 3,
-        "losses": 3,
+        "losses": 4,
         "goalsFor": 7,
-        "goalsAgainst": 8
+        "goalsAgainst": 10
       }
     },
     {
@@ -135,28 +157,6 @@
         "losses": 1,
         "goalsFor": 12,
         "goalsAgainst": 8
-      }
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "home": {
-        "played": 8,
-        "points": 10,
-        "wins": 2,
-        "draws": 4,
-        "losses": 2,
-        "goalsFor": 11,
-        "goalsAgainst": 11
-      },
-      "away": {
-        "played": 8,
-        "points": 15,
-        "wins": 4,
-        "draws": 3,
-        "losses": 1,
-        "goalsFor": 18,
-        "goalsAgainst": 12
       }
     },
     {

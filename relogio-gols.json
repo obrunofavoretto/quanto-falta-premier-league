@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-26T09:39:37.163575+00:00",
+  "fetchedAt": "2026-12-26T16:11:04.206178+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -41,21 +41,21 @@
       "completed": 16
     },
     {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "sourceId": "362",
+      "completed": 17
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "sourceId": "357",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 427353087,
       "name": "Brentford",
       "sourceId": "337",
-      "completed": 16
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "sourceId": "362",
       "completed": 16
     },
     {
@@ -4312,8 +4312,30 @@
       ],
       "firstScorer": 4139029080,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878737",
+      "date": "2026-12-26T12:30Z",
+      "home": 4139029080,
+      "away": 2318099650,
+      "hg": 2,
+      "ag": 0,
+      "goals": [
+        {
+          "team": 4139029080,
+          "minute": "16",
+          "bin": 1
+        },
+        {
+          "team": 4139029080,
+          "minute": "28",
+          "bin": 1
+        }
+      ],
+      "firstScorer": 4139029080,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 160,
+  "completedMatches": 161,
   "excluded": []
 }
