@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-26T16:11:04.206178+00:00",
+  "fetchedAt": "2026-12-26T20:43:33.839417+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,32 +18,32 @@
       "sourceId": "359"
     },
     {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "points": 33,
+      "played": 17,
+      "goalsFor": 36,
+      "goalsAgainst": 11,
+      "position": 2,
+      "sourceId": "331"
+    },
+    {
       "id": 1247788217,
       "name": "Manchester City",
       "points": 31,
       "played": 16,
       "goalsFor": 32,
       "goalsAgainst": 21,
-      "position": 2,
-      "sourceId": "382"
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "points": 30,
-      "played": 16,
-      "goalsFor": 32,
-      "goalsAgainst": 11,
       "position": 3,
-      "sourceId": "331"
+      "sourceId": "382"
     },
     {
       "id": 3776193425,
       "name": "Liverpool",
-      "points": 29,
-      "played": 16,
-      "goalsFor": 23,
-      "goalsAgainst": 16,
+      "points": 30,
+      "played": 17,
+      "goalsFor": 24,
+      "goalsAgainst": 17,
       "position": 4,
       "sourceId": "364"
     },
@@ -70,12 +70,22 @@
     {
       "id": 427353087,
       "name": "Brentford",
-      "points": 25,
-      "played": 16,
+      "points": 26,
+      "played": 17,
       "goalsFor": 29,
       "goalsAgainst": 17,
       "position": 7,
       "sourceId": "337"
+    },
+    {
+      "id": 1624054493,
+      "name": "Hull City",
+      "points": 25,
+      "played": 17,
+      "goalsFor": 23,
+      "goalsAgainst": 17,
+      "position": 8,
+      "sourceId": "306"
     },
     {
       "id": 1297411068,
@@ -84,18 +94,8 @@
       "played": 16,
       "goalsFor": 25,
       "goalsAgainst": 21,
-      "position": 8,
-      "sourceId": "361"
-    },
-    {
-      "id": 1624054493,
-      "name": "Hull City",
-      "points": 24,
-      "played": 16,
-      "goalsFor": 22,
-      "goalsAgainst": 16,
       "position": 9,
-      "sourceId": "306"
+      "sourceId": "361"
     },
     {
       "id": 1379034432,
@@ -108,24 +108,24 @@
       "sourceId": "363"
     },
     {
+      "id": 2608249282,
+      "name": "Tottenham Hotspur",
+      "points": 23,
+      "played": 17,
+      "goalsFor": 18,
+      "goalsAgainst": 17,
+      "position": 11,
+      "sourceId": "367"
+    },
+    {
       "id": 1927203410,
       "name": "Bournemouth",
       "points": 23,
-      "played": 16,
+      "played": 17,
       "goalsFor": 22,
-      "goalsAgainst": 22,
-      "position": 11,
-      "sourceId": "349"
-    },
-    {
-      "id": 2608249282,
-      "name": "Tottenham Hotspur",
-      "points": 20,
-      "played": 16,
-      "goalsFor": 17,
-      "goalsAgainst": 17,
+      "goalsAgainst": 23,
       "position": 12,
-      "sourceId": "367"
+      "sourceId": "349"
     },
     {
       "id": 3231051264,
@@ -141,11 +141,21 @@
       "id": 2054050316,
       "name": "Everton",
       "points": 18,
-      "played": 16,
+      "played": 17,
       "goalsFor": 18,
-      "goalsAgainst": 23,
+      "goalsAgainst": 25,
       "position": 14,
       "sourceId": "368"
+    },
+    {
+      "id": 3563134987,
+      "name": "Sunderland",
+      "points": 17,
+      "played": 17,
+      "goalsFor": 16,
+      "goalsAgainst": 25,
+      "position": 15,
+      "sourceId": "366"
     },
     {
       "id": 1794067481,
@@ -154,28 +164,28 @@
       "played": 16,
       "goalsFor": 17,
       "goalsAgainst": 34,
-      "position": 15,
-      "sourceId": "388"
-    },
-    {
-      "id": 3563134987,
-      "name": "Sunderland",
-      "points": 14,
-      "played": 16,
-      "goalsFor": 14,
-      "goalsAgainst": 25,
       "position": 16,
-      "sourceId": "366"
+      "sourceId": "388"
     },
     {
       "id": 1418042351,
       "name": "Fulham",
       "points": 13,
-      "played": 16,
+      "played": 17,
       "goalsFor": 15,
-      "goalsAgainst": 23,
+      "goalsAgainst": 27,
       "position": 17,
       "sourceId": "370"
+    },
+    {
+      "id": 3396454865,
+      "name": "Ipswich Town",
+      "points": 13,
+      "played": 17,
+      "goalsFor": 18,
+      "goalsAgainst": 35,
+      "position": 18,
+      "sourceId": "373"
     },
     {
       "id": 2140531550,
@@ -184,18 +194,8 @@
       "played": 16,
       "goalsFor": 22,
       "goalsAgainst": 38,
-      "position": 18,
-      "sourceId": "384"
-    },
-    {
-      "id": 3396454865,
-      "name": "Ipswich Town",
-      "points": 12,
-      "played": 16,
-      "goalsFor": 18,
-      "goalsAgainst": 35,
       "position": 19,
-      "sourceId": "373"
+      "sourceId": "384"
     },
     {
       "id": 1720017301,
