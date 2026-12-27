@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-27T06:59:02.126288+00:00",
+  "fetchedAt": "2026-12-27T14:21:24.759539+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "status": "updated",
@@ -4180,9 +4180,9 @@
       "id": "1794067481-1379034432",
       "home": 1794067481,
       "away": 1379034432,
-      "date": 1798380000000,
+      "date": null,
       "round": "Rodada a confirmar",
-      "status": "scheduled"
+      "status": "pending"
     },
     {
       "id": "1794067481-2608249282",
