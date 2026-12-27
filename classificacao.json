@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-26T20:43:33.839417+00:00",
+  "fetchedAt": "2026-12-27T00:30:58.518427+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,24 +18,24 @@
       "sourceId": "359"
     },
     {
+      "id": 1247788217,
+      "name": "Manchester City",
+      "points": 34,
+      "played": 17,
+      "goalsFor": 34,
+      "goalsAgainst": 22,
+      "position": 2,
+      "sourceId": "382"
+    },
+    {
       "id": 2330524003,
       "name": "Brighton & Hove Albion",
       "points": 33,
       "played": 17,
       "goalsFor": 36,
       "goalsAgainst": 11,
-      "position": 2,
-      "sourceId": "331"
-    },
-    {
-      "id": 1247788217,
-      "name": "Manchester City",
-      "points": 31,
-      "played": 16,
-      "goalsFor": 32,
-      "goalsAgainst": 21,
       "position": 3,
-      "sourceId": "382"
+      "sourceId": "331"
     },
     {
       "id": 3776193425,
@@ -91,9 +91,9 @@
       "id": 1297411068,
       "name": "Newcastle United",
       "points": 25,
-      "played": 16,
-      "goalsFor": 25,
-      "goalsAgainst": 21,
+      "played": 17,
+      "goalsFor": 26,
+      "goalsAgainst": 23,
       "position": 9,
       "sourceId": "361"
     },
