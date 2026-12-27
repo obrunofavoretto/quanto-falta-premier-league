@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-27T19:33:06.474150+00:00",
+  "fetchedAt": "2026-12-27T23:38:38.804274+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -20,7 +20,7 @@
       "id": 3677107027,
       "name": "Arsenal",
       "sourceId": "359",
-      "completed": 16
+      "completed": 17
     },
     {
       "id": 1247788217,
@@ -125,16 +125,16 @@
       "completed": 17
     },
     {
+      "id": 2140531550,
+      "name": "Crystal Palace",
+      "sourceId": "384",
+      "completed": 17
+    },
+    {
       "id": 3396454865,
       "name": "Ipswich Town",
       "sourceId": "373",
       "completed": 17
-    },
-    {
-      "id": 2140531550,
-      "name": "Crystal Palace",
-      "sourceId": "384",
-      "completed": 16
     }
   ],
   "matches": [
@@ -4519,8 +4519,30 @@
       ],
       "firstScorer": 1720017301,
       "firstGoalStatus": "known"
+    },
+    {
+      "id": "401878735",
+      "date": "2026-12-27T19:00Z",
+      "home": 2140531550,
+      "away": 3677107027,
+      "hg": 1,
+      "ag": 1,
+      "goals": [
+        {
+          "team": 3677107027,
+          "minute": "71",
+          "bin": 5
+        },
+        {
+          "team": 2140531550,
+          "minute": "80",
+          "bin": 6
+        }
+      ],
+      "firstScorer": 3677107027,
+      "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 169,
+  "completedMatches": 170,
   "excluded": []
 }

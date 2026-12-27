@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-27T19:33:06.474150+00:00",
+  "fetchedAt": "2026-12-27T23:38:38.804274+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -18,13 +18,13 @@
         "goalsAgainst": 7
       },
       "away": {
-        "played": 8,
-        "points": 15,
+        "played": 9,
+        "points": 16,
         "wins": 4,
-        "draws": 3,
+        "draws": 4,
         "losses": 1,
-        "goalsFor": 9,
-        "goalsAgainst": 7
+        "goalsFor": 10,
+        "goalsAgainst": 8
       }
     },
     {
@@ -402,6 +402,28 @@
       }
     },
     {
+      "id": 2140531550,
+      "name": "Crystal Palace",
+      "home": {
+        "played": 8,
+        "points": 7,
+        "wins": 2,
+        "draws": 1,
+        "losses": 5,
+        "goalsFor": 12,
+        "goalsAgainst": 18
+      },
+      "away": {
+        "played": 9,
+        "points": 6,
+        "wins": 1,
+        "draws": 3,
+        "losses": 5,
+        "goalsFor": 11,
+        "goalsAgainst": 21
+      }
+    },
+    {
       "id": 3396454865,
       "name": "Ipswich Town",
       "home": {
@@ -421,28 +443,6 @@
         "losses": 7,
         "goalsFor": 10,
         "goalsAgainst": 23
-      }
-    },
-    {
-      "id": 2140531550,
-      "name": "Crystal Palace",
-      "home": {
-        "played": 7,
-        "points": 6,
-        "wins": 2,
-        "draws": 0,
-        "losses": 5,
-        "goalsFor": 11,
-        "goalsAgainst": 17
-      },
-      "away": {
-        "played": 9,
-        "points": 6,
-        "wins": 1,
-        "draws": 3,
-        "losses": 5,
-        "goalsFor": 11,
-        "goalsAgainst": 21
       }
     }
   ]
