@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2026-12-30T19:19:50.408385+00:00",
+  "fetchedAt": "2026-12-31T00:58:01.283028+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -10,10 +10,10 @@
     {
       "id": 3677107027,
       "name": "Arsenal",
-      "points": 38,
-      "played": 17,
-      "goalsFor": 29,
-      "goalsAgainst": 15,
+      "points": 41,
+      "played": 18,
+      "goalsFor": 31,
+      "goalsAgainst": 16,
       "position": 1,
       "sourceId": "359"
     },
@@ -38,64 +38,74 @@
       "sourceId": "331"
     },
     {
+      "id": 3776193425,
+      "name": "Liverpool",
+      "points": 33,
+      "played": 18,
+      "goalsFor": 29,
+      "goalsAgainst": 19,
+      "position": 4,
+      "sourceId": "364"
+    },
+    {
       "id": 2318099650,
       "name": "Leeds United",
       "points": 30,
       "played": 18,
       "goalsFor": 27,
       "goalsAgainst": 14,
-      "position": 4,
-      "sourceId": "357"
-    },
-    {
-      "id": 3776193425,
-      "name": "Liverpool",
-      "points": 30,
-      "played": 17,
-      "goalsFor": 24,
-      "goalsAgainst": 17,
       "position": 5,
-      "sourceId": "364"
-    },
-    {
-      "id": 4139029080,
-      "name": "Aston Villa",
-      "points": 28,
-      "played": 17,
-      "goalsFor": 31,
-      "goalsAgainst": 23,
-      "position": 6,
-      "sourceId": "362"
+      "sourceId": "357"
     },
     {
       "id": 427353087,
       "name": "Brentford",
-      "points": 26,
-      "played": 17,
-      "goalsFor": 29,
-      "goalsAgainst": 17,
-      "position": 7,
+      "points": 29,
+      "played": 18,
+      "goalsFor": 32,
+      "goalsAgainst": 18,
+      "position": 6,
       "sourceId": "337"
     },
     {
       "id": 1379034432,
       "name": "Chelsea",
-      "points": 26,
-      "played": 17,
-      "goalsFor": 33,
+      "points": 29,
+      "played": 18,
+      "goalsFor": 37,
       "goalsAgainst": 30,
-      "position": 8,
+      "position": 7,
       "sourceId": "363"
+    },
+    {
+      "id": 4139029080,
+      "name": "Aston Villa",
+      "points": 28,
+      "played": 18,
+      "goalsFor": 33,
+      "goalsAgainst": 28,
+      "position": 8,
+      "sourceId": "362"
     },
     {
       "id": 1297411068,
       "name": "Newcastle United",
-      "points": 25,
-      "played": 17,
-      "goalsFor": 26,
-      "goalsAgainst": 23,
+      "points": 26,
+      "played": 18,
+      "goalsFor": 28,
+      "goalsAgainst": 25,
       "position": 9,
       "sourceId": "361"
+    },
+    {
+      "id": 1927203410,
+      "name": "Bournemouth",
+      "points": 26,
+      "played": 18,
+      "goalsFor": 24,
+      "goalsAgainst": 23,
+      "position": 10,
+      "sourceId": "349"
     },
     {
       "id": 1624054493,
@@ -104,7 +114,7 @@
       "played": 18,
       "goalsFor": 23,
       "goalsAgainst": 22,
-      "position": 10,
+      "position": 11,
       "sourceId": "306"
     },
     {
@@ -114,18 +124,18 @@
       "played": 18,
       "goalsFor": 19,
       "goalsAgainst": 18,
-      "position": 11,
+      "position": 12,
       "sourceId": "367"
     },
     {
-      "id": 1927203410,
-      "name": "Bournemouth",
-      "points": 23,
-      "played": 17,
-      "goalsFor": 22,
-      "goalsAgainst": 23,
-      "position": 12,
-      "sourceId": "349"
+      "id": 3231051264,
+      "name": "Nottingham Forest",
+      "points": 19,
+      "played": 18,
+      "goalsFor": 19,
+      "goalsAgainst": 25,
+      "position": 13,
+      "sourceId": "393"
     },
     {
       "id": 2054050316,
@@ -134,56 +144,46 @@
       "played": 18,
       "goalsFor": 18,
       "goalsAgainst": 25,
-      "position": 13,
+      "position": 14,
       "sourceId": "368"
     },
     {
-      "id": 3231051264,
-      "name": "Nottingham Forest",
-      "points": 18,
-      "played": 17,
-      "goalsFor": 17,
-      "goalsAgainst": 23,
-      "position": 14,
-      "sourceId": "393"
+      "id": 1720017301,
+      "name": "Manchester United",
+      "points": 17,
+      "played": 18,
+      "goalsFor": 25,
+      "goalsAgainst": 35,
+      "position": 15,
+      "sourceId": "360"
     },
     {
       "id": 3563134987,
       "name": "Sunderland",
       "points": 17,
-      "played": 17,
+      "played": 18,
       "goalsFor": 16,
-      "goalsAgainst": 25,
-      "position": 15,
+      "goalsAgainst": 27,
+      "position": 16,
       "sourceId": "366"
     },
     {
       "id": 1794067481,
       "name": "Coventry City",
       "points": 16,
-      "played": 17,
-      "goalsFor": 18,
-      "goalsAgainst": 37,
-      "position": 16,
-      "sourceId": "388"
-    },
-    {
-      "id": 1720017301,
-      "name": "Manchester United",
-      "points": 14,
-      "played": 17,
-      "goalsFor": 23,
-      "goalsAgainst": 35,
+      "played": 18,
+      "goalsFor": 19,
+      "goalsAgainst": 40,
       "position": 17,
-      "sourceId": "360"
+      "sourceId": "388"
     },
     {
       "id": 1418042351,
       "name": "Fulham",
       "points": 13,
-      "played": 17,
-      "goalsFor": 15,
-      "goalsAgainst": 27,
+      "played": 18,
+      "goalsFor": 16,
+      "goalsAgainst": 29,
       "position": 18,
       "sourceId": "370"
     },
@@ -191,9 +191,9 @@
       "id": 2140531550,
       "name": "Crystal Palace",
       "points": 13,
-      "played": 17,
+      "played": 18,
       "goalsFor": 23,
-      "goalsAgainst": 39,
+      "goalsAgainst": 41,
       "position": 19,
       "sourceId": "384"
     },
@@ -201,9 +201,9 @@
       "id": 3396454865,
       "name": "Ipswich Town",
       "points": 13,
-      "played": 17,
+      "played": 18,
       "goalsFor": 18,
-      "goalsAgainst": 35,
+      "goalsAgainst": 39,
       "position": 20,
       "sourceId": "373"
     }
