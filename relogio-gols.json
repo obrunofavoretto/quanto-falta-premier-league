@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2027-01-01T20:45:58.293777+00:00",
+  "fetchedAt": "2027-01-02T01:53:46.653357+00:00",
   "sourceUrl": "https://www.espn.com/soccer/league/_/name/eng.1",
   "license": "CC BY-SA 4.0",
   "source": "ESPN + Wikipedia",
@@ -35,15 +35,15 @@
       "completed": 18
     },
     {
-      "id": 3776193425,
-      "name": "Liverpool",
-      "sourceId": "364",
-      "completed": 18
-    },
-    {
       "id": 2318099650,
       "name": "Leeds United",
       "sourceId": "357",
+      "completed": 19
+    },
+    {
+      "id": 3776193425,
+      "name": "Liverpool",
+      "sourceId": "364",
       "completed": 18
     },
     {
@@ -98,7 +98,7 @@
       "id": 2054050316,
       "name": "Everton",
       "sourceId": "368",
-      "completed": 18
+      "completed": 19
     },
     {
       "id": 1720017301,
@@ -4827,6 +4827,6 @@
       "firstGoalStatus": "known"
     }
   ],
-  "completedMatches": 180,
+  "completedMatches": 181,
   "excluded": []
 }

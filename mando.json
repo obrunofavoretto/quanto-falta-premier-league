@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2027-01-01T20:45:58.293777+00:00",
+  "fetchedAt": "2027-01-02T01:53:46.653357+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -72,6 +72,28 @@
       }
     },
     {
+      "id": 2318099650,
+      "name": "Leeds United",
+      "home": {
+        "played": 9,
+        "points": 21,
+        "wins": 6,
+        "draws": 3,
+        "losses": 0,
+        "goalsFor": 18,
+        "goalsAgainst": 5
+      },
+      "away": {
+        "played": 10,
+        "points": 12,
+        "wins": 3,
+        "draws": 3,
+        "losses": 4,
+        "goalsFor": 12,
+        "goalsAgainst": 10
+      }
+    },
+    {
       "id": 3776193425,
       "name": "Liverpool",
       "home": {
@@ -91,28 +113,6 @@
         "losses": 1,
         "goalsFor": 17,
         "goalsAgainst": 11
-      }
-    },
-    {
-      "id": 2318099650,
-      "name": "Leeds United",
-      "home": {
-        "played": 8,
-        "points": 18,
-        "wins": 5,
-        "draws": 3,
-        "losses": 0,
-        "goalsFor": 15,
-        "goalsAgainst": 4
-      },
-      "away": {
-        "played": 10,
-        "points": 12,
-        "wins": 3,
-        "draws": 3,
-        "losses": 4,
-        "goalsFor": 12,
-        "goalsAgainst": 10
       }
     },
     {
@@ -304,13 +304,13 @@
         "goalsAgainst": 10
       },
       "away": {
-        "played": 9,
+        "played": 10,
         "points": 6,
         "wins": 1,
         "draws": 3,
-        "losses": 5,
-        "goalsFor": 7,
-        "goalsAgainst": 15
+        "losses": 6,
+        "goalsFor": 8,
+        "goalsAgainst": 18
       }
     },
     {

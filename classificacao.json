@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2027-01-01T20:45:58.293777+00:00",
+  "fetchedAt": "2027-01-02T01:53:46.653357+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -38,24 +38,24 @@
       "sourceId": "331"
     },
     {
+      "id": 2318099650,
+      "name": "Leeds United",
+      "points": 33,
+      "played": 19,
+      "goalsFor": 30,
+      "goalsAgainst": 15,
+      "position": 4,
+      "sourceId": "357"
+    },
+    {
       "id": 3776193425,
       "name": "Liverpool",
       "points": 33,
       "played": 18,
       "goalsFor": 29,
       "goalsAgainst": 19,
-      "position": 4,
-      "sourceId": "364"
-    },
-    {
-      "id": 2318099650,
-      "name": "Leeds United",
-      "points": 30,
-      "played": 18,
-      "goalsFor": 27,
-      "goalsAgainst": 14,
       "position": 5,
-      "sourceId": "357"
+      "sourceId": "364"
     },
     {
       "id": 427353087,
@@ -141,9 +141,9 @@
       "id": 2054050316,
       "name": "Everton",
       "points": 19,
-      "played": 18,
-      "goalsFor": 18,
-      "goalsAgainst": 25,
+      "played": 19,
+      "goalsFor": 19,
+      "goalsAgainst": 28,
       "position": 14,
       "sourceId": "368"
     },
