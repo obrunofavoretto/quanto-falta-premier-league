@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2027-01-02T08:57:38.968686+00:00",
+  "fetchedAt": "2027-01-02T16:05:21.096920+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "teams": [
@@ -28,6 +28,28 @@
       }
     },
     {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "home": {
+        "played": 9,
+        "points": 22,
+        "wins": 7,
+        "draws": 1,
+        "losses": 1,
+        "goalsFor": 25,
+        "goalsAgainst": 5
+      },
+      "away": {
+        "played": 10,
+        "points": 15,
+        "wins": 4,
+        "draws": 3,
+        "losses": 3,
+        "goalsFor": 16,
+        "goalsAgainst": 9
+      }
+    },
+    {
       "id": 1247788217,
       "name": "Manchester City",
       "home": {
@@ -47,28 +69,6 @@
         "losses": 2,
         "goalsFor": 15,
         "goalsAgainst": 10
-      }
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "home": {
-        "played": 8,
-        "points": 19,
-        "wins": 6,
-        "draws": 1,
-        "losses": 1,
-        "goalsFor": 21,
-        "goalsAgainst": 3
-      },
-      "away": {
-        "played": 10,
-        "points": 15,
-        "wins": 4,
-        "draws": 3,
-        "losses": 3,
-        "goalsFor": 16,
-        "goalsAgainst": 9
       }
     },
     {
@@ -314,28 +314,6 @@
       }
     },
     {
-      "id": 1720017301,
-      "name": "Manchester United",
-      "home": {
-        "played": 9,
-        "points": 14,
-        "wins": 4,
-        "draws": 2,
-        "losses": 3,
-        "goalsFor": 17,
-        "goalsAgainst": 16
-      },
-      "away": {
-        "played": 9,
-        "points": 3,
-        "wins": 0,
-        "draws": 3,
-        "losses": 6,
-        "goalsFor": 8,
-        "goalsAgainst": 19
-      }
-    },
-    {
       "id": 3563134987,
       "name": "Sunderland",
       "home": {
@@ -355,6 +333,28 @@
         "losses": 6,
         "goalsFor": 10,
         "goalsAgainst": 17
+      }
+    },
+    {
+      "id": 1720017301,
+      "name": "Manchester United",
+      "home": {
+        "played": 9,
+        "points": 14,
+        "wins": 4,
+        "draws": 2,
+        "losses": 3,
+        "goalsFor": 17,
+        "goalsAgainst": 16
+      },
+      "away": {
+        "played": 10,
+        "points": 3,
+        "wins": 0,
+        "draws": 3,
+        "losses": 7,
+        "goalsFor": 10,
+        "goalsAgainst": 23
       }
     },
     {

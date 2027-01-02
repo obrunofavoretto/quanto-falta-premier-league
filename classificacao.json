@@ -1,7 +1,7 @@
 {
   "league": "eng-premier-league",
   "season": 2026,
-  "fetchedAt": "2027-01-02T08:57:38.968686+00:00",
+  "fetchedAt": "2027-01-02T16:05:21.096920+00:00",
   "sourceUrl": "https://en.wikipedia.org/wiki/2026%E2%80%9327_Premier_League",
   "license": "CC BY-SA 4.0",
   "source": "Wikipédia — colaboradores do artigo",
@@ -18,24 +18,24 @@
       "sourceId": "359"
     },
     {
+      "id": 2330524003,
+      "name": "Brighton & Hove Albion",
+      "points": 37,
+      "played": 19,
+      "goalsFor": 41,
+      "goalsAgainst": 14,
+      "position": 2,
+      "sourceId": "331"
+    },
+    {
       "id": 1247788217,
       "name": "Manchester City",
       "points": 35,
       "played": 18,
       "goalsFor": 34,
       "goalsAgainst": 22,
-      "position": 2,
-      "sourceId": "382"
-    },
-    {
-      "id": 2330524003,
-      "name": "Brighton & Hove Albion",
-      "points": 34,
-      "played": 18,
-      "goalsFor": 37,
-      "goalsAgainst": 12,
       "position": 3,
-      "sourceId": "331"
+      "sourceId": "382"
     },
     {
       "id": 2318099650,
@@ -148,24 +148,24 @@
       "sourceId": "368"
     },
     {
-      "id": 1720017301,
-      "name": "Manchester United",
-      "points": 17,
-      "played": 18,
-      "goalsFor": 25,
-      "goalsAgainst": 35,
-      "position": 15,
-      "sourceId": "360"
-    },
-    {
       "id": 3563134987,
       "name": "Sunderland",
       "points": 17,
       "played": 18,
       "goalsFor": 16,
       "goalsAgainst": 27,
-      "position": 16,
+      "position": 15,
       "sourceId": "366"
+    },
+    {
+      "id": 1720017301,
+      "name": "Manchester United",
+      "points": 17,
+      "played": 19,
+      "goalsFor": 27,
+      "goalsAgainst": 39,
+      "position": 16,
+      "sourceId": "360"
     },
     {
       "id": 1794067481,
